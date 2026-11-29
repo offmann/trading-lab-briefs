@@ -3,22 +3,22 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-11-28T10:59:59+01:00",
+    "generatedAt": "2026-11-29T09:24:00+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-11-28",
-      "label": "17–28 Nov 2026, Europe/Paris",
+      "to": "2026-11-29",
+      "label": "17–29 Nov 2026, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 21,
+      "scout": 22,
       "brief": 5,
       "thesis-change": 3,
       "evening": 4,
       "thinkers": 1
     },
-    "messageCount": 34
+    "messageCount": 35
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -1624,6 +1624,44 @@
         }
       ],
       "provenance": "alpha-log.json A-20261128-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-11-29-pcb-bookings",
+      "sourceId": "A-20261129-01",
+      "date": "2026-11-29",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "AI board shortage: premium laminate tightens, commodity eases, and bookings outrun shipments",
+      "layers": [
+        "2d",
+        "2a"
+      ],
+      "primaryLayer": "2d",
+      "verdict": "watch",
+      "bullets": [
+        "Global Electronics Association (18 Nov): PCB bookings +56.1% vs shipments +13.3% in the year to September. [S]",
+        "High-layer AI boards: lead times 16-20+ weeks; shortage seen through 1H 2027, relief unlikely before mid-2028. [S]",
+        "Grade split (late-Nov channel reports): top low-loss laminate up another 8-10%, standard FR-4 cut 5-8% by one supplier. [S]",
+        "Inference: scarcity is in premium materials, not boards in general. Pricing power sits with low-loss laminate and glass-cloth makers.",
+        "Watch: bookings growing about 4x faster than shipments [C] is also the 2021 double-ordering pattern. The association itself warns against double-booking."
+      ],
+      "counterView": "Hyperscalers are locking supply on real orders, and new laminate capacity takes 2-3 years to qualify, so the gap may be real demand, not froth.",
+      "sources": [
+        {
+          "name": "Global Electronics Association",
+          "url": "https://www.electronics.org/news-release/global-electronics-association-growing-shortages-across-pcb-supply-chain-threaten-next"
+        },
+        {
+          "name": "Evertiq / Confidee",
+          "url": "https://evertiq.com/news/2026-11-23-pcb-copper-laminate-supply-update-fr-4-now-under-pressure"
+        },
+        {
+          "name": "Laminate grade split",
+          "url": "https://pcba-hyh.com/en/industry-news/laminate-grade-split-m8-increase-standard-fr4-easing-buyer-2026"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261129-01. Clock time was not recorded, so sentAt is null."
     }
   ]
 }
