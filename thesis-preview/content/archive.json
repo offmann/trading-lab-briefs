@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-11-30T09:22:33+01:00",
+    "generatedAt": "2026-11-30T10:52:39+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-11-30",
@@ -13,12 +13,12 @@
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
       "scout": 24,
-      "brief": 5,
+      "brief": 6,
       "thesis-change": 3,
       "evening": 4,
       "thinkers": 2
     },
-    "messageCount": 38
+    "messageCount": 39
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -1662,6 +1662,58 @@
         }
       ],
       "provenance": "alpha-log.json A-20261129-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "brief-2026-11-30",
+      "date": "2026-11-30",
+      "sentAt": "2026-11-30T11:15:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "brief",
+      "title": "AI credit is the tell this week; every custom chip still runs through the foundry",
+      "layers": [
+        "3b",
+        "3a",
+        "2d",
+        "2a",
+        "1a"
+      ],
+      "primaryLayer": "3b",
+      "verdict": "watch",
+      "bullets": [
+        "The Fed's November stability report counts more than 1 trillion dollars of signed-but-unstarted data-center leases and more than 2 trillion of take-or-pay contracts and guarantees at seven large tech firms. AI-related debt is about 31 percent of investment-grade corporate bond issuance this year. [S]",
+        "Banks including Citi and JPMorgan are marketing AI loan portfolios, partly through synthetic risk transfers. A 4.5 billion dollar GPU loan backed by a Meta contract may price this week; initial talk was 7 to 7.5 percent. Pricing well above that would mean the AI lending squeeze is worsening. [S]",
+        "Amazon plans to sell Trainium systems for other companies' data centers from late 2027, and its chip chief names TSMC capacity as a key constraint. Custom chips gain share from GPUs, but the foundry gets paid either way. [S]",
+        "Ibiden, the leading AI-chip substrate maker, signed land for up to four new plants (about 2 trillion yen, output after 2030); its current expansion is reportedly customer-funded. [S]",
+        "Texas resumed data-center environmental permits on 16 November, but grid hookups for large new data-center loads stay paused until ERCOT's 10 December reports. The governor-elect has pledged her own moratorium after 19 January. [S]"
+      ],
+      "counterView": "The Fed's off-balance-sheet figures are undiscounted maximums mostly backed by very strong companies, banks tidy their books every December, and Amazon has named no outside buyer, price or volume for Trainium.",
+      "sources": [
+        {
+          "name": "Federal Reserve Financial Stability Report, Nov 2026",
+          "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf"
+        },
+        {
+          "name": "Benzinga on Semafor: banks shop AI loans",
+          "url": "https://www.benzinga.com/markets/tech/26/11/63664911/citigroup-jpmorgan-chase-banks-reportedly-shop-ai-loans-synthetic-risk-transfer"
+        },
+        {
+          "name": "Quartz on Bloomberg: Meta-backed GPU loan",
+          "url": "https://qz.com/coreweave-banks-meta-backed-loan-sale-112526"
+        },
+        {
+          "name": "MLQ.ai: Amazon Trainium outside AWS",
+          "url": "https://mlq.ai/news/amazon-readies-trainium-sales-outside-aws-as-reinvent-opens/"
+        },
+        {
+          "name": "Nikkei Asia: Ibiden substrate plan",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity"
+        },
+        {
+          "name": "Texas Tribune: TCEQ resumes permits",
+          "url": "https://www.texastribune.org/2026/11/17/tceq-environmental-data-center-permits-resume/"
+        }
+      ],
+      "provenance": "Advisor message as sent."
     },
     {
       "id": "thinkers-2026-11-30",
