@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-11-30T08:36:03+01:00",
+    "generatedAt": "2026-11-30T09:22:33+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-11-30",
@@ -12,13 +12,13 @@
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 22,
+      "scout": 24,
       "brief": 5,
       "thesis-change": 3,
       "evening": 4,
       "thinkers": 2
     },
-    "messageCount": 36
+    "messageCount": 38
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -1722,6 +1722,73 @@
         }
       ],
       "provenance": "Advisor message as sent."
+    },
+    {
+      "id": "scout-2026-11-30-ai-drug-discovery-compute-cost",
+      "sourceId": "A-20261130-02",
+      "date": "2026-11-30",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "AI drug discovery: compute is under a tenth of the cost; pharma money is the real signal",
+      "layers": [
+        "5"
+      ],
+      "primaryLayer": "5",
+      "verdict": "watch",
+      "bullets": [
+        "Iambic's first public-company update: nine-month operating costs about 108 million dollars, compute under 10 million [S, company release 16 Nov 2026].",
+        "GAAP collaboration revenue about 24 million dollars, but partner billings about 100 million; eight pharma deals since 2024, AbbVie, Bayer and Takeda this year [S].",
+        "Pipeline: second AI-designed drug (IAM217) cleared by FDA for trials; first (IAM1363) showed 36% response, registrational trial planned 2027 [S].",
+        "So what: the bottleneck in AI biotech is the lab and the clinic, not GPUs. AI-bio won't be a big chip buyer; platforms win on pharma prepayments [inference].",
+        "Watch: billings vs revenue at AI-bio peers, and whether IAM1363's 2027 trial gets FDA sign-off."
+      ],
+      "counterView": "One young company with a non-standard billings metric and an unbroken-down compute figure; big training runs may sit with partners or cloud credits, so the ratio may not generalize.",
+      "sources": [
+        {
+          "name": "Iambic Q3 release (SEC, 16 Nov)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526462184/iam-ex99_1.htm"
+        },
+        {
+          "name": "AI4S.fyi summary",
+          "url": "https://ai4s.fyi/timeline/e/iambic-q3-2026-iam217-fda-cleared-compute-under-10m"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261130-02. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-11-30-china-custom-hbm",
+      "sourceId": "A-20261130-01",
+      "date": "2026-11-30",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "China's memory workaround: Huawei skips ahead to wide, hybrid-bonded HBM",
+      "layers": [
+        "2b",
+        "2d"
+      ],
+      "primaryLayer": "2b",
+      "verdict": "watch",
+      "bullets": [
+        "Huawei will present a custom HBM at ISSCC on 16 Feb 2027: 64 channels, 4096-bit interface (twice HBM4), controllers inside the stack, 5-layer wafer-to-wafer hybrid bonding [S, ISSCC program via TrendForce 26 Nov 2026].",
+        "CXMT will also show a 32Gb DDR5 chip built with wafer-to-wafer bonding [S]. Samsung and SK hynix have pushed hybrid bonding out to 16-high HBM4E at the earliest [S].",
+        "Why it's missed: only a paper title so far, no speed, yield or volume data [S]. Shut out of top tools, China is skipping ahead on 3D stacking instead [inference].",
+        "So what: over years, less Chinese demand for Korean HBM and for imported accelerators. Bonding demand tilts to wafer bonders, not chip-to-wafer tools [inference].",
+        "Watch: the full paper on 16 Feb (bandwidth, power, yield), Ascend volumes, and any export rules on wafer-bonding tools."
+      ],
+      "counterView": "A conference paper is not mass production. Wafer-to-wafer stacking scraps the whole stack when one layer is bad, and Korea's HBM lead and capacity are still years ahead.",
+      "sources": [
+        {
+          "name": "TrendForce (26 Nov)",
+          "url": "https://www.trendforce.com/news/2026/11/26/news-huawei-reportedly-set-to-unveil-custom-hbm-architecture-with-twice-hbm4s-interface-width-and-hybrid-bonding/"
+        },
+        {
+          "name": "Limchip explainer (26 Nov)",
+          "url": "https://www.limchip.com/industry-insights/huawei-custom-hbm-hybrid-bonding-isscc-2027.html"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261130-01. Clock time was not recorded, so sentAt is null."
     }
   ]
 }
