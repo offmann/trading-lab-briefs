@@ -115,12 +115,19 @@ test("five-layer cake maps 13 tiles, respects GEV and AVGO rules, and links mess
 });
 
 test("overview weekly changes and scoreboard match archive versions and theses", () => {
-  assert.equal(model.weeklyChanges.length, 4);
-  assert.deepEqual(model.weeklyChanges.map((c) => c.version), [1, 2, 3, 4]);
+  assert.equal(model.weeklyChanges.length, rawArchive.houseThesis.versions.length);
+  assert.deepEqual(
+    model.weeklyChanges.map((c) => c.version),
+    rawArchive.houseThesis.versions.map((v) => v.version),
+  );
   assert.ok(model.weeklyChanges.every((c) => c.linkedMessages.length >= 1));
 
   const counts = model.scoreboard.map((lane) => lane.items.length);
-  assert.deepEqual(counts, [4, 3, 7]);
+  assert.deepEqual(counts, [
+    rawArchive.theses.strengthened.length,
+    rawArchive.theses.qualifiedOrEased.length,
+    rawArchive.theses.open.length,
+  ]);
 });
 
 test("feed filters by type, layer, sublayer, stance, and text and groups by day", () => {
@@ -136,8 +143,11 @@ test("feed filters by type, layer, sublayer, stance, and text and groups by day"
   assert.ok(l1.length > l1b.length);
 
   const search = filterMessages(model.messages, { text: "ERCOT" });
-  assert.equal(search.length, 1);
-  assert.equal(search[0].id, "scout-2026-11-17-ercot");
+  assert.ok(search.length >= 1);
+  assert.ok(search.some((m) => m.id === "scout-2026-11-17-ercot"));
+  const specific = filterMessages(model.messages, { text: "Batch Zero leaves most of the data-center queue" });
+  assert.equal(specific.length, 1);
+  assert.equal(specific[0].id, "scout-2026-11-17-ercot");
 
   const sorted = sortMessages(model.messages);
   assert.equal(sorted[0].date, uniqueDates.at(-1));

@@ -581,17 +581,24 @@ function buildThesisCard() {
 
 function buildTimelineStripCard() {
   const counts = model.meta.counts || {};
-  return h("section", { class: "surface-card timeline-strip-card", "aria-label": "Weekly signal timeline" }, [
+  const visibleDays = model.timelineDays.slice(-14);
+  const pulseRange = visibleDays.length < model.timelineDays.length
+    ? formatCoverageRange(visibleDays[0]?.date, visibleDays.at(-1)?.date, { short: true })
+    : coverageLabel({ short: true });
+  return h("section", { class: "surface-card timeline-strip-card", "aria-label": "Signal timeline" }, [
     h("div", {}, [
       h("div", { class: "kicker-row" }, [
-        h("p", { class: "kicker", text: `${coverageLabel({ short: true })} Pulse · ${sentItemCount()} Items` }),
+        h("p", { class: "kicker", text: `${pulseRange} Pulse · ${sentItemCount()} Items` }),
         h("button", {
           type: "button",
           class: "link-btn",
           onClick: () => showView("feed"),
         }, ["Open feed", icon("arrowRight")]),
       ]),
-      h("div", { class: "timeline-bars" }, model.timelineDays.map((day) => {
+      h("div", {
+        class: `timeline-bars${visibleDays.length > 8 ? " is-multiweek" : ""}`,
+        style: `--day-cols: ${Math.max(1, visibleDays.length)}`,
+      }, visibleDays.map((day) => {
         const dayNum = day.date.slice(8, 10).replace(/^0/, "");
         const wk = formatWeekdayShort(day.date).slice(0, 2);
         return h("button", {
@@ -799,10 +806,15 @@ function buildTileInspector(tile, extraClass, closeBtnId) {
 }
 
 function buildWhatChangedSection() {
+  const firstVerDate = model.weeklyChanges[0]?.effectiveOn;
+  const lastVerDate = model.weeklyChanges.at(-1)?.effectiveOn;
+  const verSpan = firstVerDate && lastVerDate
+    ? formatCoverageRange(firstVerDate, lastVerDate)
+    : coverageLabel();
   return h("section", { class: "overview-section" }, [
     h("div", { class: "section-header" }, [
-      h("h2", { text: "What Changed This Week" }),
-      h("p", { text: "Four house-view updates across 18–23 Nov 2026 and the strongest live pushback." }),
+      h("h2", { text: "House-View Checkpoints" }),
+      h("p", { text: `${model.weeklyChanges.length} dated house-view updates (${verSpan}) and the strongest live pushback.` }),
     ]),
     h("div", { class: "changes-grid" }, model.weeklyChanges.map((change) => h("article", { class: "change-card" }, [
       h("div", {}, [

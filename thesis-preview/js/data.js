@@ -247,9 +247,14 @@ export function createArchiveModel(raw) {
 
   const weeklyChanges = (raw.houseThesis.versions || []).map((ver) => {
     const extra = VERSION_LINKS[ver.version] || {};
-    const linked = (extra.messageIds || [])
+    let linked = (extra.messageIds || [])
       .map((id) => messageById.get(id))
       .filter(Boolean);
+    if (!linked.length) {
+      linked = sortedMessages
+        .filter((msg) => msg.date === ver.effectiveOn && msg.type !== "scout")
+        .slice(0, 2);
+    }
     return {
       id: `version.${ver.version}`,
       version: ver.version,

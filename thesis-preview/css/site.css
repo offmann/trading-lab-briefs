@@ -657,10 +657,16 @@ button.layer-tag:hover {
 
 .timeline-bars {
   display: grid;
-  grid-template-columns: repeat(8, minmax(0, 1fr));
-  gap: 0.28rem;
+  grid-template-columns: repeat(var(--day-cols, 8), minmax(0, 1fr));
+  gap: 0.24rem;
   margin-top: 0.2rem;
   align-items: end;
+}
+
+@media (max-width: 639px) {
+  .timeline-bars.is-multiweek {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
 }
 
 .day-col {
