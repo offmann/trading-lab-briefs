@@ -3,11 +3,11 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-11-29T09:24:00+01:00",
+    "generatedAt": "2026-11-30T08:35:44+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-11-29",
-      "label": "17–29 Nov 2026, Europe/Paris",
+      "to": "2026-11-30",
+      "label": "17–30 Nov 2026, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
@@ -16,9 +16,9 @@
       "brief": 5,
       "thesis-change": 3,
       "evening": 4,
-      "thinkers": 1
+      "thinkers": 2
     },
-    "messageCount": 35
+    "messageCount": 36
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -1662,6 +1662,66 @@
         }
       ],
       "provenance": "alpha-log.json A-20261129-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "thinkers-2026-11-30",
+      "date": "2026-11-30",
+      "sentAt": "2026-11-30T08:55:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "thinkers",
+      "title": "Thinkers scan: AI credit and flat AI spending challenge the build; memory and power views firm up",
+      "layers": [
+        "3a",
+        "2a",
+        "4",
+        "2b",
+        "1a"
+      ],
+      "primaryLayer": "3a",
+      "verdict": "watch",
+      "bullets": [
+        "Challenges · Groundbreaker 'Mark to Swap' (shared by Michael Burry): credit default swaps on the companies guaranteeing AI data-center leases imply ratings four to seven notches below their agency ratings, so the AI build is priced like high yield and the lab-to-hyperscaler credit chain is circular. https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing",
+        "Challenges · Ramp AI Index and OpenRouter: business AI spend rose only 1.65 percent in October while token prices kept falling; OpenRouter's own blog (26 Nov) says price elasticity fell from 5.5 to 1.2 even as token volume grew 44 times this year. Cheaper tokens are no longer raising total spend. https://ramp.com/data/ai-index-nov-2026",
+        "Challenges · SemiAnalysis: the chip index fell 43 percent in five months, the worst start to a semis downturn since 1994; demand, not supply, is now the bottleneck and AI lab revenue is the number to watch. https://x.com/SemiAnalysis_/status/2127130952174321970",
+        "Mixed · Elon Musk: rents for large training blocks are rising while small blocks under about 5,000 GPUs get cheaper; Ackman: passive funds shrink the float so levered quants set prices at the margin. https://x.com/elonmusk/status/2126572259896623544 · https://x.com/BillAckman/status/2127218090769563933",
+        "Agrees · Micron Memory Japan: DRAM will be even tighter in 2027 and 2028, buyers get about half of what they ask for; Taiwan voted to scrap its nuclear-free policy, with chipmakers asking for reactor restarts. https://www.digitimes.com/news/a20261130VL208/micron-dram-capacity-2027.html · https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573"
+      ],
+      "counterView": "The credit alarm may be overstated: the swaps are new and thin, hedging flows widen them, broad investment-grade spreads are calm, and the same spend slowdown in December 2024 and November 2025 reversed with new model launches.",
+      "sources": [
+        {
+          "name": "Groundbreaker: Mark to Swap",
+          "url": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing"
+        },
+        {
+          "name": "Michael Burry on X",
+          "url": "https://x.com/michaeljburry/status/2126150924955521043"
+        },
+        {
+          "name": "Ramp AI Index, November 2026",
+          "url": "https://ramp.com/data/ai-index-nov-2026"
+        },
+        {
+          "name": "SemiAnalysis on X",
+          "url": "https://x.com/SemiAnalysis_/status/2127130952174321970"
+        },
+        {
+          "name": "Elon Musk on GPU rents",
+          "url": "https://x.com/elonmusk/status/2126572259896623544"
+        },
+        {
+          "name": "Bill Ackman on X",
+          "url": "https://x.com/BillAckman/status/2127218090769563933"
+        },
+        {
+          "name": "DIGITIMES on Micron DRAM outlook",
+          "url": "https://www.digitimes.com/news/a20261130VL208/micron-dram-capacity-2027.html"
+        },
+        {
+          "name": "Taipei Times on nuclear referendum",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573"
+        }
+      ],
+      "provenance": "Advisor message as sent."
     }
   ]
 }
