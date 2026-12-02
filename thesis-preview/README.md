@@ -20,6 +20,10 @@ Run the test suite from `thesis-preview/`:
 node --test
 ```
 
+## Research methodology (proposal)
+
+See [RESEARCH_METHODOLOGY.md](RESEARCH_METHODOLOGY.md) for the proposed analytical discipline, concrete critiques of the November archive, thesis-ledger design and evaluation priorities. Research agents should read it when reviewing the house thesis or proposing changes to the research process. It is not a change to the live agent's instructions or published house view until deliberately adopted.
+
 ## Views and structure
 
 - **Overview** — concise house thesis (with expandable full six-tenet text and counter-view), an activity timeline strip whose date range is taken from `content/archive.json`, the interactive **Five-Layer AI Infrastructure Cake** (`L5` Applications down to `L1` Physical foundation, coloured by heat with bottleneck markers and clickable sublayer signal inspectors), four **What Changed This Week** version cards (`v1`–`v4`), and the **Theses Scoreboard** as interactive visual chips (`Strengthened`, `Qualified / Eased`, `Open / Watch`).
