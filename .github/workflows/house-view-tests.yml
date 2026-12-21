@@ -1,0 +1,33 @@
+name: House View tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "thesis-preview/**"
+      - "grok-bot/**"
+      - ".github/workflows/house-view-tests.yml"
+  pull_request:
+    paths:
+      - "thesis-preview/**"
+      - "grok-bot/**"
+      - ".github/workflows/house-view-tests.yml"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: thesis-preview
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run House View tests
+        run: node --test
