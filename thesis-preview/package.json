@@ -1,0 +1,11 @@
+{
+  "name": "house-view",
+  "private": true,
+  "type": "module",
+  "description": "House View v2 static site and private notes Worker.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8765",
+    "sync-public": "node scripts/sync-public.mjs"
+  }
+}
