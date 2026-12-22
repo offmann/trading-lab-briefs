@@ -3,23 +3,23 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-21T09:22:43+01:00",
+    "generatedAt": "2026-12-22T09:26:30+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-12-21",
-      "label": "17 Nov–21 Dec 2026, Europe/Paris",
+      "to": "2026-12-22",
+      "label": "17 Nov–22 Dec 2026, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 46,
+      "scout": 48,
       "brief": 19,
       "thesis-change": 3,
       "evening": 13,
       "thinkers": 5,
       "alert": 2
     },
-    "messageCount": 88
+    "messageCount": 90
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4051,6 +4051,86 @@
         }
       ],
       "provenance": "alpha-log.json A-20261221-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-22-dram-margins-overtake-hbm",
+      "sourceId": "A-20261222-01",
+      "date": "2026-12-22",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Conventional DRAM margins have overtaken HBM across memory makers, raising cycle sensitivity",
+      "layers": [
+        "2b",
+        "2d"
+      ],
+      "primaryLayer": "2b",
+      "verdict": "watch",
+      "bullets": [
+        "Micron's FQ1 FY27 10-Q (filed 18 Dec): its Cloud Memory unit, which houses HBM, posted an 83% gross margin and 78% operating margin — trailing every non-HBM unit (Core Data Center 86%, Mobile and Client 89%, Automotive and Embedded 83%). [S]",
+        "Korean brokerage estimates reported 21–22 Dec show the same inversion: Kiwoom puts HBM at roughly 7% of Samsung's 2026 operating profit vs about 70% from conventional DRAM; Eugene Investment sees SK hynix's HBM profit share falling from 37.3% in 2025 to 8.4% in 2026. [S]",
+        "Cause: HBM3E absorbs roughly 3x the wafers of conventional DRAM per bit (rising toward 4x for HBM4E and over 5x for HBM5 per Micron), starving legacy DRAM supply while HBM carries heavy new-equipment depreciation. [S]",
+        "Inference: memory earnings in 2026–2027 are far more exposed to quarterly conventional DRAM pricing than the secular-HBM story implies — which is why 2027 profit forecasts now diverge sharply across brokerages.",
+        "Watch: Q2 2027 conventional DRAM contract resets and whether annual HBM pricing cushions earnings if DDR4 spot and DDR5 contract prices soften."
+      ],
+      "counterView": "Annual HBM supply contracts and ongoing 3x-to-5x wafer intensity can act as an earnings floor in a downturn; Kiwoom projects HBM's share of Samsung operating profit rising toward 63% by 2028 once new-tool depreciation rolls off.",
+      "sources": [
+        {
+          "name": "Micron FQ1 FY27 Results (17 Dec)",
+          "url": "https://investors.micron.com/quarterly-results"
+        },
+        {
+          "name": "Micron Form 10-Q (18 Dec)",
+          "url": "https://www.stocktitan.net/sec-filings/MU/10-q-micron-technology-inc-quarterly-earnings-report-c98fd8376e6c.html"
+        },
+        {
+          "name": "BusinessKorea (21 Dec)",
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284242"
+        },
+        {
+          "name": "TrendForce (22 Dec)",
+          "url": "https://www.trendforce.com/news/2026/12/22/news-hbm-profit-share-at-samsung-and-sk-hynix-reportedly-to-fall-below-10-in-2026-will-2027-mark-a-turning-point/"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261222-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-22-non-china-inp-laser-lockups",
+      "sourceId": "A-20261222-02",
+      "date": "2026-12-22",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Non-China optical laser capacity is locking up early: AWS backs STMicro while distributors pre-order Sivers",
+      "layers": [
+        "2c",
+        "2d"
+      ],
+      "primaryLayer": "2c",
+      "verdict": "watch",
+      "bullets": [
+        "Sivers Semiconductors (22 Dec): received a 5.8 million USD initial purchase order from WT Microelectronics for 100 megawatts InP CW-DFB lasers targeting 800G and 1.6T AI data-center transceivers, ramping in 2027 with Glasgow fab expansion from 2028. [S]",
+        "STMicroelectronics (16 Dec): acquired Almae's InP laser capabilities, unveiled its European-manufactured ST Lumiere optical platform, and expanded its AWS collaboration with a second multi-year, multi-billion-dollar laser supply agreement. [S]",
+        "Two independent primary releases confirm the non-China side of the laser-chip bottleneck flagged on 19 Dec: China's InP ramp stays mostly domestic, while Western cloud and Asian module chains are securing European InP laser sources years ahead.",
+        "Inference: optical interconnect value capture is moving upstream from commodity pluggable assembly toward InP laser dies and integrated silicon-photonics platforms as clusters shift to 800G, 1.6T, and co-packaged optics.",
+        "Watch: qualification milestones and 2027 volume ramp cadence at European and Japanese InP laser suppliers, plus hyperscaler co-packaged optics adoption timelines."
+      ],
+      "counterView": "Initial distributor orders are small and multi-year hyperscaler frameworks are not guaranteed take-or-pay revenue; copper interconnects and higher-yield incumbent laser fabs could ease the squeeze before 2028.",
+      "sources": [
+        {
+          "name": "Sivers Semiconductors PR (22 Dec)",
+          "url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/"
+        },
+        {
+          "name": "STMicroelectronics ST Lumiere / Almae PR (16 Dec)",
+          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html"
+        },
+        {
+          "name": "STMicroelectronics Corporate Newsroom (16 Dec AWS)",
+          "url": "https://newsroom.st.com/all-news/corporate"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261222-02. Clock time was not recorded, so sentAt is null."
     }
   ]
 }
