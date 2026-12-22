@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-22T10:57:16+01:00",
+    "generatedAt": "2026-12-22T22:04:22+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-12-22",
@@ -15,11 +15,11 @@
       "scout": 48,
       "brief": 20,
       "thesis-change": 3,
-      "evening": 13,
+      "evening": 14,
       "thinkers": 5,
       "alert": 2
     },
-    "messageCount": 91
+    "messageCount": 92
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4192,6 +4192,34 @@
         }
       ],
       "provenance": "alpha-log.json A-20261222-02. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "evening-2026-12-22-pjm-2029-30-bra-cap-shortfall",
+      "date": "2026-12-22",
+      "sentAt": "2026-12-22T22:15:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "evening",
+      "title": "PJM 2029/30 capacity auction hits 337.83 dollars cap as shortfall more than doubles to 16.3 gigawatts",
+      "layers": [
+        "1a",
+        "1d"
+      ],
+      "primaryLayer": "1a",
+      "verdict": "strengthens",
+      "bullets": [
+        "All 17 PJM delivery areas cleared at the 337.83 dollars/MW-day UCAP price cap — the fourth consecutive cap-clearing auction (up from 325.00 dollars in 2028/29) and the final year under the temporary collar; total auction value was 16.2 billion dollars [S] (2026-12-22, PJM BRA Report).",
+        "Procured capacity (142,399.1 megawatts UCAP including FRR) fell 16,313.3 megawatts short of the reliability requirement, more than 2.3x the prior 6,831.3 megawatts shortfall; projected RPM reserve margin dropped to 7.1% (8.0% total) vs the 20.4% target [S] (2026-12-22, PJM BRA Report).",
+        "Peak load forecast rose +5,963 megawatts (+3.6%) mainly from large data-center loads, while RPM offered supply fell 6,061.1 megawatts and new generation plus uprates added just 1,343.7 megawatts UCAP [S] (2026-12-22, PJM BRA Report).",
+        "PJM's uncapped simulation puts the shadow clearing price at 594.48 dollars/MW-day RTO-wide (32.4 billion dollars total), with COMED at 892.16 dollars/MW-day (import capability fell 68% on data-center load) and MAAC at 674.08 dollars/MW-day — reinforcing physical scarcity pricing for existing PJM baseload nuclear and gas generators [S] (2026-12-22, PJM BRA Report)."
+      ],
+      "counterView": "PJM notes part of the 6.1 gigawatts supply drop reflects resources shifting to bilateral FRR commitments above the 2026 load forecast rather than lost physical megawatts, and a 16.3 gigawatts shortfall with 594 dollars-892 dollars shadow prices sharpens political pressure (MD/NJ/DC appeals court challenge, FERC co-location rules, and PJM's 2030 prompt-seasonal redesign) that could extend caps or shift transmission costs onto generators.",
+      "sources": [
+        {
+          "name": "PJM 2029/2030 Base Residual Auction Report (PDF)",
+          "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+        }
+      ],
+      "provenance": "Advisor message as sent."
     }
   ]
 }
