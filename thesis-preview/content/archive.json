@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-22T09:26:57+01:00",
+    "generatedAt": "2026-12-22T10:57:16+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-12-22",
@@ -13,13 +13,13 @@
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
       "scout": 48,
-      "brief": 19,
+      "brief": 20,
       "thesis-change": 3,
       "evening": 13,
       "thinkers": 5,
       "alert": 2
     },
-    "messageCount": 90
+    "messageCount": 91
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4051,6 +4051,67 @@
         }
       ],
       "provenance": "alpha-log.json A-20261221-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "brief-2026-12-22",
+      "date": "2026-12-22",
+      "sentAt": "2026-12-22T11:00:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "brief",
+      "title": "US Congress passes S.6088 chip-export package 331-0; PJM auction tonight and US PCE tomorrow gate power and macro",
+      "layers": [
+        "2d",
+        "2a",
+        "1a",
+        "2b",
+        "4"
+      ],
+      "primaryLayer": "2d",
+      "verdict": "weakens",
+      "bullets": [
+        "Sublayer pulse — Tightening: 2d equipment export policy (S.6088 / MATCH Act passed US House 331-0 on 21 Dec) and 2c optical lasers. Weakening: 2b memory spot (DDR5 16Gb down 17.31% over 30 days, DDR4 16Gb down 16.06%, TrendForce 22 Dec) and Bitcoin ETF flows (negative 216.6 million dollars on 21 Dec; five-day sum negative 825.8 million dollars, Farside). Unchanged: 1a power ahead of PJM results tonight and H100 GPU rentals (3.19 and 7.13 dollars per GPU-hour, Silicon Data).",
+        "The one thing: S.6088 (Export Controls Modernization Act, combining MATCH, AI Overwatch, and Chip Security) passed the Senate by unanimous consent on 20 Dec and the House 331-0 on 21 Dec, moving to the President's desk. Enactment starts a 150-day clock for the Netherlands and Japan to match US curbs on immersion-DUV tools and China servicing, shifting export risk from executive discretion to statute. [S]",
+        "ASML stated on 22 Dec that the vote triggers no immediate operational changes and capacity expansion plans continue, but warned MATCH threatens China tool servicing and could spur Chinese rivals; European Commission leaders criticized the bill. [S]",
+        "China hyperscaler demand is rerouting rather than disappearing: Reuters and TrendForce reported on 22 Dec that ByteDance, Alibaba, and Tencent committed to over 2 million Intel Crescent Island AI chips (estimated 16 to 22 billion dollars) amid NVIDIA China shipment pauses. [S]",
+        "Layer 4 positioning test: Anthropic fell 11.9% intraday and closed down 4.24% on its 21 Dec Nasdaq-100 debut despite 12.8 to 18.7 billion dollars in estimated passive buying, after an 87% post-IPO rally. [S]",
+        "Key catalysts ahead: PJM 2029/2030 capacity auction results release tonight after 22:00 Paris (collar cap 337.83 dollars per megawatt-day, floor 181.91 dollars) following FERC's 17 Dec co-location order; US November Core PCE (consensus plus 0.2% month-over-month, 3.4% year-over-year) and final Q3 GDP print Wednesday 23 Dec at 14:30 Paris amid January 2027 Fed hike pricing. [S]"
+      ],
+      "counterView": "The 150-day MATCH Act window leaves room for Washington, The Hague, and Tokyo to negotiate legacy-servicing carve-outs while non-China EUV demand stays supply-constrained through 2028; Intel's reported China commitments are non-binding single-source reports that future rules could still restrict.",
+      "sources": [
+        {
+          "name": "Congress.gov S.6088 Actions",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions"
+        },
+        {
+          "name": "Reuters 21 Dec (House vote)",
+          "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+        },
+        {
+          "name": "Traverse Intel (150-day MATCH clock)",
+          "url": "https://traverseintel.com/analysis/match-act-150-day-allied-chip-tool-test-s-6088-house"
+        },
+        {
+          "name": "CNBC 22 Dec (ASML & chip stocks)",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+        },
+        {
+          "name": "TrendForce 22 Dec (Intel Crescent Island)",
+          "url": "https://www.trendforce.com/news/2026/12/22/news-intel-reportedly-secures-up-to-us22b-in-china-ai-chip-commitments-amid-nvidia-shipment-disruptions/"
+        },
+        {
+          "name": "Energy News Beat (PJM 2029/30 auction)",
+          "url": "https://energynewsbeat.co/electrical-generation/pjms-2029-2030-capacity-auction-faces-a-337-83-cap-after-fercs-co-location-order/"
+        },
+        {
+          "name": "CME Econoday (US PCE consensus)",
+          "url": "https://www.cmegroup.com/education/events/econoday/667164"
+        },
+        {
+          "name": "Farside BTC ETF flows",
+          "url": "https://farside.co.uk/btc/"
+        }
+      ],
+      "provenance": "Advisor message as sent."
     },
     {
       "id": "scout-2026-12-22-dram-margins-overtake-hbm",
