@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-22T09:26:30+01:00",
+    "generatedAt": "2026-12-22T09:26:57+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-12-22",
@@ -4109,7 +4109,7 @@
       "primaryLayer": "2c",
       "verdict": "watch",
       "bullets": [
-        "Sivers Semiconductors (22 Dec): received a 5.8 million USD initial purchase order from WT Microelectronics for 100 megawatts InP CW-DFB lasers targeting 800G and 1.6T AI data-center transceivers, ramping in 2027 with Glasgow fab expansion from 2028. [S]",
+        "Sivers Semiconductors (22 Dec): received a 5.8 million USD initial purchase order from WT Microelectronics for 100-milliwatt InP CW-DFB lasers targeting 800G and 1.6T AI data-center transceivers, ramping in 2027 with Glasgow fab expansion from 2028. [S]",
         "STMicroelectronics (16 Dec): acquired Almae's InP laser capabilities, unveiled its European-manufactured ST Lumiere optical platform, and expanded its AWS collaboration with a second multi-year, multi-billion-dollar laser supply agreement. [S]",
         "Two independent primary releases confirm the non-China side of the laser-chip bottleneck flagged on 19 Dec: China's InP ramp stays mostly domestic, while Western cloud and Asian module chains are securing European InP laser sources years ahead.",
         "Inference: optical interconnect value capture is moving upstream from commodity pluggable assembly toward InP laser dies and integrated silicon-photonics platforms as clusters shift to 800G, 1.6T, and co-packaged optics.",
