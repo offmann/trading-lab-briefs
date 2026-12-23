@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-23T09:22:54+01:00",
+    "generatedAt": "2026-12-23T10:50:58+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-12-23",
@@ -13,13 +13,13 @@
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
       "scout": 50,
-      "brief": 20,
+      "brief": 22,
       "thesis-change": 3,
       "evening": 14,
       "thinkers": 5,
       "alert": 2
     },
-    "messageCount": 94
+    "messageCount": 96
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4217,6 +4217,87 @@
         {
           "name": "PJM 2029/2030 Base Residual Auction Report (PDF)",
           "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+        }
+      ],
+      "provenance": "Advisor message as sent."
+    },
+    {
+      "id": "brief-2026-12-23-offday-sp-cuts-nvda-aa-minus",
+      "date": "2026-12-23",
+      "sentAt": "2026-12-23T11:00:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "brief",
+      "title": "S&P cuts Nvidia to AA- (outlook negative) on governance and export-control risk",
+      "layers": [
+        "2a"
+      ],
+      "primaryLayer": "2a",
+      "verdict": "watch",
+      "bullets": [
+        "S&P lowered Nvidia's long-term rating one notch to AA- from AA on 22 Dec, outlook negative; cites material control weaknesses, executive-oversight gaps and open probes. [S]",
+        "Nvidia closed -4.6% on 22 Dec (134.93 dollars) amid a -4.57% SOX day driven by the export bill. [S]",
+        "So what: a rating agency now prices the governance risk already flagged in NVDA pillar P4 (in review, adds paused); still AA- grade, no funding stress.",
+        "Read-across to AI credit stress (REVIEW): CNBC tallies 70 billion dollars+ of Nvidia 2026 investments (equity buys 58.1 billion dollars in 9M FY27 vs ~5 billion dollars); vendor financing now sits on a negatively watched balance sheet.",
+        "Watch: any second agency action; remediation timeline in the next 10-K; whether 2027 investment pace slows."
+      ],
+      "counterView": "AA- is still near the top of the scale; the trigger is governance, not cash generation, and demand data show no sign of rolling over.",
+      "sources": [
+        {
+          "name": "S&P Global Ratings",
+          "url": "https://www.spglobal.com/ratings/en/regulatory/consolidated-search-landing/searchType/Entity/searchTerm/nvidia"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        },
+        {
+          "name": "CNBC (investments)",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+        },
+        {
+          "name": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2026/12/23/chip-index-tumbles-46-percent-as-us-export-control-bill"
+        }
+      ],
+      "provenance": "Advisor message as sent."
+    },
+    {
+      "id": "brief-2026-12-23-offday-trump-hesitates-s6088",
+      "date": "2026-12-23",
+      "sentAt": "2026-12-23T11:00:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "brief",
+      "title": "Trump hedges on signing the chip export bill: pocket veto is now a live outcome",
+      "layers": [
+        "2d",
+        "2a"
+      ],
+      "primaryLayer": "2d",
+      "verdict": "watch",
+      "bullets": [
+        "S.6088 was presented to the President on 21 Dec, the last sitting day of the session. [S]",
+        "Trump on 22 Dec: \"We'll see — I'm looking at it now\"; told WSJ it could drive chip stocks down very substantially. [S]",
+        "With Congress adjourned, no signature within ~10 days (Sundays excepted) is a pocket veto; new Congress sits 3 Jan; Busan truce expires 10 Jan (Chip Dispatch). [S]/[C]",
+        "So what: the 150-day NL/Japan DUV and servicing clock (ASML P2 amber) is not yet running; a veto would be relief for 2d tools, a signature confirms the 22 Dec read.",
+        "EU (von der Leyen) and Japan (Akazawa) are pushing back publicly; that pressure favours delay or a narrower re-run in 2027."
+      ],
+      "counterView": "Veto-proof 331-0 / unanimous majorities mean a pocket veto may only delay; a new Congress can pass it again quickly, so the policy risk does not go away.",
+      "sources": [
+        {
+          "name": "Congress.gov S.6088",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-info"
+        },
+        {
+          "name": "LA Times via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/trumps-chip-export-dilemma-pits-194323103.html"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a"
+        },
+        {
+          "name": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/chip-export-bill-sits-with-trump-as-ten-day-veto-clock-runs"
         }
       ],
       "provenance": "Advisor message as sent."
