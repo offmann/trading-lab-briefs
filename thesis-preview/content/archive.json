@@ -3,23 +3,23 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-22T22:04:22+01:00",
+    "generatedAt": "2026-12-23T09:22:54+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-12-22",
-      "label": "17 Nov–22 Dec 2026, Europe/Paris",
+      "to": "2026-12-23",
+      "label": "17 Nov–23 Dec 2026, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 48,
+      "scout": 50,
       "brief": 20,
       "thesis-change": 3,
       "evening": 14,
       "thinkers": 5,
       "alert": 2
     },
-    "messageCount": 92
+    "messageCount": 94
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4220,6 +4220,76 @@
         }
       ],
       "provenance": "Advisor message as sent."
+    },
+    {
+      "id": "scout-2026-12-23-enveda-claude-fda-ind-clearance",
+      "sourceId": "A-20261223-02",
+      "date": "2026-12-23",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "FDA clears Enveda IND with a Claude-drafted Investigator's Brochure, compressing regulatory drafting from months to hours",
+      "layers": [
+        "5",
+        "4"
+      ],
+      "primaryLayer": "5",
+      "verdict": "watch",
+      "bullets": [
+        "Enveda primary release (18 Dec): FDA cleared the IND for ENV-096 (first-in-class oral small molecule for alcohol-associated liver disease; first patients dosed 1 Dec) with no hold comments — Enveda's fourth AI-discovered molecule to enter human trials since Oct 2024. [S]",
+        "Under its late-Oct 2026 R&D collaboration with Anthropic, Enveda used Claude over a structured layer of toxicology, bioanalytical, and PK study facts to write the first draft of the Investigator's Brochure submitted in the cleared IND; human clinical and QA review found one minor unit-conversion error prior to filing. [S]",
+        "On the same structured data layer, Claude drafted IND Module 2 summaries in roughly 4 hours vs about 3 months manually at Enveda (excluding expert review), and flagged all 11 actionable issues across 1,061 pages of Phase 2 manufacturing batch records in an internal test. [S]",
+        "Why underappreciated: directly complements the 21 Dec peer-reviewed Tancev audit (A-20261221-02). While AI has not yet proven higher Phase II/III clinical success rates, this is an FDA-cleared proof point of quality-adjusted efficiency in regulatory writing and CMC QA — lowering pre-IND cycle time and cost per shot on goal.",
+        "Inference: near-term AI-bio value capture in Layer 5 is emerging in R&D and regulatory throughput rather than proven clinical hit-rate lifts; for Layer 4 models (Anthropic), FDA-audited workflow adoption signals enterprise stickiness beyond software coding.",
+        "Watch: whether top-20 pharma sponsors adopt LLM-drafted IND modules across multi-asset portfolios, and whether faster pre-IND throughput improves Phase II clinical efficacy rather than simply generating more Phase I attrition."
+      ],
+      "counterView": "Vendor-reported metrics from a private biotech partnered with Anthropic; expert review time is excluded from the 4-hour vs 3-month comparison, and an IND clearance only permits Phase 1 dosing — it does not change the flat Phase II/III clinical attrition documented in the Dec 2026 Tancev audit.",
+      "sources": [
+        {
+          "name": "Enveda Press Release (18 Dec)",
+          "url": "https://enveda.com/news/fda-clears-envedas-ai-drafted-ind-for-env-096/"
+        },
+        {
+          "name": "Pharmaphorum (Dec 2026)",
+          "url": "https://pharmaphorum.com/news/envedas-claude-ai-generated-ind-clears-fda"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261223-02. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-23-samsung-broadcom-plp-verification",
+      "sourceId": "A-20261223-01",
+      "date": "2026-12-23",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Samsung and Broadcom reportedly verify square panel-level packaging as AI chips outgrow round wafers",
+      "layers": [
+        "2d",
+        "2a"
+      ],
+      "primaryLayer": "2d",
+      "verdict": "watch",
+      "bullets": [
+        "Seoul Economic Daily (22 Dec, Korean trade press citing industry sources; single evidence family, unconfirmed by either company): Broadcom is verifying Samsung's 2.3D Cube-E panel-level packaging (PLP) line at Cheonan Plant 5 to build Broadcom's 3.5D XDSiP custom AI accelerator packages. [S]",
+        "Technical spec reported: Samsung's 2.3D Cube-E embeds silicon bridges in an RDL on a square panel to connect up to 16 chips in a 95 mm by 105 mm package; Broadcom's 3.5D XDSiP combines 12 HBM stacks and two vertically stacked logic bundles in a 100 mm by 100 mm package. [S]",
+        "Samsung is reviewing a second PLP line at Giheung Line 6 (Kairos Project) contingent on profitability; by comparison, TSMC has built a 310 mm by 310 mm CoPoS pilot line targeting 2H 2028 mass production, and ASE targets a 310 mm line in 1H 2027. [S]",
+        "Why underappreciated: consensus treats TSMC CoWoS-L as an uncontested advanced-packaging bottleneck through 2028; square panels cut circular-wafer edge waste as packages exceed 3x reticle size and could add real supply elasticity in 2d packaging while giving 2a custom-ASIC designers (Broadcom) leverage against foundry pricing.",
+        "Inference: if Broadcom qualifies Samsung PLP for hyperscaler XPUs (Google TPU, Meta MTIA, OpenAI), advanced-packaging value capture could begin fragmenting beyond TSMC before 2028 — a watch item for 2d packaging moats and a supply-resilience positive for 2a ASIC designers.",
+        "Watch: formal confirmation from Samsung or Broadcom, Giheung Line 6 capex approval, and yield or warpage milestones against TSMC's 2H 2028 CoPoS ramp."
+      ],
+      "counterView": "Single unconfirmed Korean press family; process verification is far from high-yield mass production — panel-level packaging has historically struggled with warpage and fine-pitch interconnect yields at ultra-large die sizes, and TSMC CoWoS-L remains the proven volume standard through 2028.",
+      "sources": [
+        {
+          "name": "Seoul Economic Daily — Samsung Teams With Broadcom on Square AI Chip Panels (22 Dec)",
+          "url": "https://en.sedaily.com/business/2026/12/22/samsung-to-build-rectangular-ai-chip-panels-with-broadcom"
+        },
+        {
+          "name": "Seoul Economic Daily — Samsung Weighs Giheung PLP Expansion (22 Dec)",
+          "url": "https://en.sedaily.com/business/2026/12/22/square-panels-hold-triple-the-chips-samsung-weighs-giheung"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261223-01. Clock time was not recorded, so sentAt is null."
     }
   ]
 }
