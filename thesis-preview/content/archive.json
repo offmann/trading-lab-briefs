@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-24T09:20:59+01:00",
+    "generatedAt": "2026-12-24T10:55:29+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-12-24",
@@ -13,13 +13,13 @@
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
       "scout": 53,
-      "brief": 22,
+      "brief": 23,
       "thesis-change": 3,
       "evening": 14,
       "thinkers": 5,
       "alert": 2
     },
-    "messageCount": 99
+    "messageCount": 100
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4371,6 +4371,68 @@
         }
       ],
       "provenance": "alpha-log.json A-20261223-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "brief-2026-12-24",
+      "date": "2026-12-24",
+      "sentAt": "2026-12-24T11:00:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "brief",
+      "title": "PJM capacity shortfall doubles to 16.3 gigawatts at the price cap; 3.4% Core PCE cements 85% January Fed hike odds",
+      "layers": [
+        "1a",
+        "2b",
+        "2d",
+        "3a",
+        "2a"
+      ],
+      "primaryLayer": "1a",
+      "verdict": "watch",
+      "bullets": [
+        "Sublayer pulse — Tightening: 1a power and grid (PJM 2029/2030 auction fell 16,313 megawatts short with a 7.1% reserve margin vs 20.4% target) and macro financing costs (US November Core PCE 3.4% year-over-year, January 27 Fed hike 85% priced). Weakening: 2b commodity DRAM spot (DDR5 16Gb down 19.18% over 30 days, DDR4 16Gb down 17.09%, TrendForce 24 Dec) and 2d equipment policy overhang (S.6088 awaiting presidential action through January 1). Unchanged: 2a GPU rentals (H100 neocloud 3.19 and hyperscaler 7.13 dollars per GPU-hour, Silicon Data 23 Dec) and Bitcoin cycle metrics (Mayer 0.703, Fear 13).",
+        "The one thing: PJM Interconnection's 2029/2030 Base Residual Auction (22 Dec primary release) cleared 131,466 megawatts at the federally approved 337.83 dollars per megawatt-day cap (fourth straight capped auction) but fell 16,313 megawatts short of its reliability requirement — more than double the roughly 6,800 and 6,500 megawatt shortfalls in the prior two auctions. PJM proposed a March 2027 reliability backstop auction (pending FERC approval) and an expedited interconnection track. [S]",
+        "Macro and Layer 3 financing check: US November PCE printed 3.8% year-over-year (+0.1% month-over-month) and Core PCE hit 3.4% (+0.2% month-over-month, highest since November 2023), pushing futures to 85% odds of a 25 basis point Fed hike to 4.25–4.50% on January 27 and 64% odds of 4.50–4.75% by March 17 (25bp.eu, 23 Dec). Against five tracked hyperscalers running aggregate capex at 128.0% of operating cash flow (SEC XBRL), higher-for-longer rates keep AI credit stress in review. [S][C]",
+        "2b memory bifurcation: Korean trade press (Yonhap and Chosun Daily via TrendForce, 22–24 Dec; single press family, unconfirmed) reports SK hynix is building a 1 to 5 megawatt AI memory testbed in San Jose to co-validate HBM and server memory on NVIDIA and AMD AI platforms for live LLM serving, even as commodity DDR5 and DDR4 spot prices drop 17% to 19% over 30 days. [S][C]",
+        "2d policy countdown: S.6088 (Export Controls Modernization Act / MATCH Act) remains Presented to President (21 Dec) on Congress.gov as of 24 Dec, leaving a constitutional sign-or-veto window through Friday, January 1, 2027 before any 150-day allied alignment clock starts on DUV tools and China servicing. [S]",
+        "Crypto check: Bitcoin trades near 48,250 dollars (OKX, 24 Dec; down 21.25% over 30 days, Mayer Multiple 0.703, Fear and Greed 13), while US spot ETF flows turned modestly positive at +19.8 million dollars on 23 Dec (IBIT +58.7 million, FBTC +5.1 million), easing the five-day sum to negative 350.9 million dollars (Farside). [S][C]",
+        "Key catalysts ahead: US early market close 24 Dec (19:00 Paris) and Christmas closure 25 Dec; S.6088 deadline January 1; US December Employment Report January 8; US December CPI January 13."
+      ],
+      "counterView": "PJM's COO publicly warned that existing generators leaving the capacity auction for bilateral data-center contracts runs counter to the Ratepayer Protection Pledge, raising FERC and state risk of extended price caps or self-supplied new-generation mandates; meanwhile, a presidential veto of S.6088 or cooler Q1 inflation would rapidly reverse the equipment and financing overhangs.",
+      "sources": [
+        {
+          "name": "PJM Inside Lines (22 Dec)",
+          "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
+        },
+        {
+          "name": "Yahoo Finance — Nov PCE (23 Dec)",
+          "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html"
+        },
+        {
+          "name": "Reuters — US PCE (23 Dec)",
+          "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/"
+        },
+        {
+          "name": "25bp.eu — Fed Futures (23 Dec)",
+          "url": "https://25bp.eu/en/fed/"
+        },
+        {
+          "name": "TrendForce — SK hynix Testbed (24 Dec)",
+          "url": "https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-builds-u-s-testbed-to-validate-memory-with-nvidia-amd-ai-chips-amid-custom-hbm-push/"
+        },
+        {
+          "name": "TrendForce — DRAM Spot (24 Dec)",
+          "url": "https://www.trendforce.com/price/dram/dram_spot"
+        },
+        {
+          "name": "Congress.gov — S.6088",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+        },
+        {
+          "name": "Farside — BTC ETF Flows",
+          "url": "https://farside.co.uk/btc/"
+        }
+      ],
+      "provenance": "Advisor message as sent."
     },
     {
       "id": "scout-2026-12-24-fda-priority-review-intismeran-mrna",
