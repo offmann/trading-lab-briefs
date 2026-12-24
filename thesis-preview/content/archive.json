@@ -3,23 +3,23 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-23T10:50:58+01:00",
+    "generatedAt": "2026-12-24T09:20:59+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-12-23",
-      "label": "17 Nov–23 Dec 2026, Europe/Paris",
+      "to": "2026-12-24",
+      "label": "17 Nov–24 Dec 2026, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 50,
+      "scout": 53,
       "brief": 22,
       "thesis-change": 3,
       "evening": 14,
       "thinkers": 5,
       "alert": 2
     },
-    "messageCount": 96
+    "messageCount": 99
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4371,6 +4371,106 @@
         }
       ],
       "provenance": "alpha-log.json A-20261223-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-24-fda-priority-review-intismeran-mrna",
+      "sourceId": "A-20261224-03",
+      "date": "2026-12-24",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "FDA grants Priority Review to Merck and Moderna's individualized mRNA cancer vaccine (PDUFA 28 Jun 2027)",
+      "layers": [
+        "5"
+      ],
+      "primaryLayer": "5",
+      "verdict": "watch",
+      "bullets": [
+        "Merck and Moderna primary release (22 Dec): FDA accepted and granted Priority Review to the BLA for intismeran autogene (mRNA-4157) plus KEYTRUDA as adjuvant therapy in completely resected stage IIB–IV melanoma, setting a June 28, 2027 PDUFA target action date — potentially the first FDA-approved individualized neoantigen therapy (INT) and mRNA cancer treatment. [S]",
+        "Backed by Phase 3 INTerpath-001 (n=1,137, NCT05933577; NEJM / ESMO 2026): at 24.6 months median follow-up, the combination reduced risk of recurrence or death by 42% (HR=0.58, 95% CI 0.45–0.75, p<0.0001) and distant metastasis or death by 38% (HR=0.62, p=0.0012) versus KEYTRUDA alone; post-immunization (>6 months), RFS risk fell 58% (HR=0.42). [S]",
+        "Merck and Moderna are running nine Phase 2/3 INTerpath trials across melanoma, NSCLC (three Phase 3 trials), bladder, and renal cell carcinoma; Phase 2 INTerpath-005 in muscle-invasive urothelial cancer met expansion criteria. [S]",
+        "Why underappreciated: overlooked on AI-infra feeds during chip-export news, this is a dated Layer 5 regulatory inflection for computational biology — patient-specific tumor sequencing, algorithmic neoantigen selection, and bespoke mRNA synthesis crossing from Phase 3 proof into FDA Priority Review.",
+        "Inference: supports the Layer 5 hypothesis that proprietary clinical data, regulatory approvals, and bespoke manufacturing workflows anchor durable biotech value capture; creates a clean June 28, 2027 catalyst for MRNA with platform read-across to BNTX's individualized mRNA oncology pipeline and tumor-sequencing/diagnostics demand (ILMN, TEM).",
+        "Watch: any FDA advisory committee scheduling, commercial manufacturing turnaround time and reimbursement terms ahead of June 28, 2027, and Phase 3 NSCLC readouts."
+      ],
+      "counterView": "Priority Review does not guarantee approval or commercial margin — bespoke patient-by-patient manufacturing brings complex logistics, turnaround delays (first-6-month HR=0.99 prior to immunization effect), and payer scrutiny that will govern actual ROI even if approved.",
+      "sources": [
+        {
+          "name": "Merck & Moderna Press Release via BioSpace (22 Dec)",
+          "url": "https://www.biospace.com/press-releases/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma"
+        },
+        {
+          "name": "BioPharma Dive (23 Dec)",
+          "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261224-03. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-24-semco-broadcom-glass-substrate",
+      "sourceId": "A-20261224-01",
+      "date": "2026-12-24",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Broadcom validates Samsung Electro-Mechanics' glass substrate in a TSMC-packaged AI test, clearing a key 2d hurdle",
+      "layers": [
+        "2d",
+        "2a"
+      ],
+      "primaryLayer": "2d",
+      "verdict": "watch",
+      "bullets": [
+        "The Elec exclusive (24 Dec, Korean trade press citing industry sources; single evidence family, unconfirmed by companies): Samsung Electro-Mechanics' (SEMCO) glass core substrate passed Broadcom's initial reliability evaluation at the finished-package level — incorporating AI chips and passives, packaged and tested by TSMC — reported as an industry first. [S]",
+        "The prototype replaces the copper-clad laminate (CCL) organic core of an FC-BGA substrate with glass plus ABF/copper build-up, clearing the primary commercialization hurdle of thermal-expansion mismatch causing warpage and horizontal glass cracking (SeWaRe) during chip mounting. [S]",
+        "SEMCO had failed a customer reliability evaluation in Aug 2026 and delayed mass production from 2H 2027 to 2028; the pass is expected to accelerate line buildout at GlaSSEM (SEMCO's glass-core JV with Sumitomo Chemical's Dongwoo Fine-Chem), alongside external core suppliers Jungwoo M-Tech, Chemtronics, and Soulbrain. [S]",
+        "Why underappreciated: separate from yesterday's Samsung Foundry PLP report (A-20261223-01) and six days after LG Innotek + SEMCO's ~10T KRW organic FC-BGA capex wave (A-20261218-03), this sharpens the 2d toll-vs-shortage split — organic FC-BGA faces both a 2028–2030 supply wave and a glass-core ceiling on >100–120 mm packages, while TSMC's packaging integration (2d) and Broadcom's custom XPUs (2a) capture the upgrade regardless of substrate vendor.",
+        "Inference: reinforces that durable 2d value sits in leading-edge packaging integration and next-gen materials rather than copyable organic-substrate capacity, while easing a physical scaling ceiling for 2a custom ASICs.",
+        "Watch: official confirmation from Broadcom, SEMCO, or TSMC, GlaSSEM production-line capex disclosure, and follow-on multi-cycle reliability qualifications toward 2028 commercial volume."
+      ],
+      "counterView": "Single unconfirmed Korean trade-press report; this is only an initial reliability pass built on an existing organic-substrate layout — multi-cycle qualification, product and size selection, and high-yield ramp at GlaSSEM still stand between today and 2028+ commercial shipments.",
+      "sources": [
+        {
+          "name": "The Elec — Broadcom Validates Samsung Electro-Mechanics' Glass Substrate (24 Dec)",
+          "url": "https://www.thelec.net/news/articleView.html?idxno=16764"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261224-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-24-vistra-amazon-beaver-valley-pjm-smr",
+      "sourceId": "A-20261224-02",
+      "date": "2026-12-24",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Vistra's 8-K locks 1,872 megawatts of PJM nuclear with Amazon while shifting 960 megawatts SMR development risk off its balance sheet",
+      "layers": [
+        "1a",
+        "1d"
+      ],
+      "primaryLayer": "1a",
+      "verdict": "strengthens",
+      "bullets": [
+        "Vistra Corp. Form 8-K (21 Dec): signed a 20-year agreement with Amazon to supply 1,872 megawatts of carbon-free energy, capacity, and attributes from its Beaver Valley nuclear plant in Pennsylvania (PJM), beginning Jan 1, 2027 and ramping fully by Jan 1, 2029; per Exhibit 99.1, electricity from both existing units and proposed SMRs will flow into the PJM grid for all users. [S]",
+        "In parallel, Vistra signed a Funding Development Agreement (FDA) with Amazon and a Joint Development Agreement (JDA) with X-energy (XE) to evaluate a 12-unit, 960-MW Xe-100 SMR facility at Beaver Valley; the 8-K explicitly states the FDA and JDA 'require minimal investment by the Company,' with Amazon funding development and committing to a long-term PPA upon feasibility. [S]",
+        "Filed one day before PJM's 2029/2030 Base Residual Auction cleared at the 337.83 dollars/MW-day cap with a 16,313 megawatts reliability shortfall (evening-2026-12-22), alongside Vistra's 140-MW Beaver Valley uprate announced Jan 2026. [S]",
+        "Why underappreciated: beyond the headline nuclear PPA, the primary 8-K shows two structural 1a shifts — hyperscalers are adopting grid-connected 20-year PJM contracts that sidestep behind-the-meter co-location curtailment friction (A-20261219-01), and incumbents are shifting early SMR development risk onto hyperscaler balance sheets.",
+        "Inference: strengthens 1a nuclear-incumbent value capture and financing resilience for PJM peers (CEG, TLN) — existing baseload locks 20-year contracted cash flows into a 16.3 gigawatts PJM deficit without forcing utilities to absorb first-of-a-kind SMR construction risk.",
+        "Watch: whether CEG or TLN replicate hyperscaler-funded SMR development agreements in PJM, and whether state or FERC regulators tighten rules on grid-connected nuclear PPAs following PJM's 16.3 gigawatts shortfall."
+      ],
+      "counterView": "Contract pricing is undisclosed in the 8-K, so realized returns versus PJM's 337.83 dollars/MW-day cap cannot be verified; the 960-MW SMR is only at feasibility stage with no FID or construction permit, and bilateral lockups of existing PJM nuclear could intensify state regulatory pushback.",
+      "sources": [
+        {
+          "name": "Vistra Corp. Form 8-K (21 Dec)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+        },
+        {
+          "name": "Vistra / Amazon / X-energy Press Release (21 Dec)",
+          "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261224-02. Clock time was not recorded, so sentAt is null."
     }
   ]
 }
