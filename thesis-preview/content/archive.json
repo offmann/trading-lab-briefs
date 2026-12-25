@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-25T09:23:48+01:00",
+    "generatedAt": "2026-12-25T21:23:24+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-12-25",
@@ -15,11 +15,11 @@
       "scout": 56,
       "brief": 23,
       "thesis-change": 3,
-      "evening": 15,
+      "evening": 16,
       "thinkers": 5,
       "alert": 2
     },
-    "messageCount": 104
+    "messageCount": 105
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4662,6 +4662,50 @@
         }
       ],
       "provenance": "alpha-log.json A-20261225-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "evening-2026-12-25-coinbase-exploit",
+      "date": "2026-12-25",
+      "sentAt": "2026-12-25T21:25:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "evening",
+      "title": "Coinbase confirms Christmas Day deposit-processing exploit; customer funds unaffected",
+      "layers": [
+        "5"
+      ],
+      "primaryLayer": "5",
+      "verdict": "watch",
+      "bullets": [
+        "Primary confirmation: Coinbase Chief Security Officer Jeff Lunglhofer confirmed on X (25 Dec, 14:06 Europe/Paris) that attackers exploited a deposit-processing bug on Christmas morning to take 'a small amount of our corporate cash,' adding that the bug is patched, recovery efforts are underway, and there is 'no impact to customer funds' or platform operations. [S]",
+        "On-chain loss estimates vs company disclosure: on-chain trackers MLM Onchain (reported by CoinDesk and Cointelegraph) and Lookonchain estimated roughly USD 80 million to USD 85.6 million drained across 40 wallets—mostly USDC plus 115.5 cbBTC—and swapped into roughly 42,454 ETH and 18.68 million DAI. Coinbase has not confirmed any dollar figure. [S]",
+        "Zero spot-market or stablecoin contagion: US and European equity markets were closed for Christmas Day, while 24/7 crypto markets shrugged off the incident (OKX ~21:22 Europe/Paris): BTC USD 49,370 (+2.04% 24h), ETH USD 1,575 (+2.48% 24h), and USDC USD 1.00054 (0.00% move, no depeg). [S][C]",
+        "BTC cycle context: separate from the exploit, US spot BTC ETFs printed USD +281.7 million net inflows on 24 Dec (IBIT USD +135.7 million, FBTC USD +140.8 million), tipping the rolling 5-day sum slightly positive to USD +20.2 million after weeks of outflows—though a single positive 5-day reading does not yet confirm a sustained flow turn with BTC still in deep drawdown (−49.1% from 365-day high, Mayer 0.719, Fear and Greed 15). [S][C]",
+        "Watch next: whether Coinbase discloses the final corporate loss in an SEC filing or post-mortem, and whether any secondary custody-confidence questions emerge given Coinbase's role as custodian for major US spot BTC ETFs."
+      ],
+      "counterView": "The incident was an isolated software deposit-processing bug hitting corporate cash rather than a private-key or customer-custody breach; Coinbase holds multi-billion-dollar corporate liquidity, spot BTC/ETH/USDC showed zero stress, and ETF custody operations were not reported as affected.",
+      "sources": [
+        {
+          "name": "Coinbase CISO Jeff Lunglhofer on X (25 Dec 2026)",
+          "url": "https://x.com/JLunglhofer/status/2136448524996812950"
+        },
+        {
+          "name": "Lookonchain on X (25 Dec 2026)",
+          "url": "https://x.com/lookonchain/status/2136456151743267327"
+        },
+        {
+          "name": "CoinDesk (25 Dec 2026)",
+          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+        },
+        {
+          "name": "Cointelegraph (25 Dec 2026)",
+          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+        },
+        {
+          "name": "Farside BTC ETF Flows (24 Dec 2026)",
+          "url": "https://farside.co.uk/btc/"
+        }
+      ],
+      "provenance": "Advisor message as sent."
     }
   ]
 }
