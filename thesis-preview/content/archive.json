@@ -3,23 +3,23 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-24T21:20:46+01:00",
+    "generatedAt": "2026-12-25T09:23:48+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-12-24",
-      "label": "17 Nov–24 Dec 2026, Europe/Paris",
+      "to": "2026-12-25",
+      "label": "17 Nov–25 Dec 2026, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 53,
+      "scout": 56,
       "brief": 23,
       "thesis-change": 3,
       "evening": 15,
       "thinkers": 5,
       "alert": 2
     },
-    "messageCount": 101
+    "messageCount": 104
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4570,6 +4570,98 @@
         }
       ],
       "provenance": "Advisor message as sent."
+    },
+    {
+      "id": "scout-2026-12-25-open-models-agentic-cost-curve",
+      "sourceId": "A-20261225-02",
+      "date": "2026-12-25",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Open models cut agentic cost per solved task by 64%–98% across 13 SII benchmarks via parallel tool calling and lower token pricing",
+      "layers": [
+        "4",
+        "3",
+        "2a"
+      ],
+      "primaryLayer": "4",
+      "verdict": "watch",
+      "bullets": [
+        "Fireworks AI analysis of 13 Specialized Intelligence Index (SII) benchmarks and thousands of agent runs (23 Dec 2026): on DeepSWE, DeepSeek V4.1 Flash (1214) solved 80% of tasks vs GPT-6.3 Astra's 77.8% at roughly 44x lower cost per attempt (USD 0.16 vs USD 6.98); on Rogo's Big Finance Benchmark, Meta's Muse Spark Open came within 1.4 percentage points of Gemini 4 Argon at 64% lower inference cost per task. [S]",
+        "On Novee's PWNBench security benchmark (4 attempts per app), V4.1 Flash identified 42% of known vulnerabilities at USD 5.28 average API cost vs Gemini 4 Argon's 43% at USD 155 and Claude Opus 5.5's 57% at USD 301; in Ramp's fixed USD 1,000 repo-scan test, DeepSeek identified 34 potential vulnerabilities vs 10 for Astra and 8 for Mythos before both frontier models exhausted their budgets. [S]",
+        "Why underappreciated: roughly half of the Oct-to-Dec improvement came from behavioral efficiency rather than token price cuts — parallel tool calling reduced agent turns by 40% to 50% across Claude Code, Kimi Code, and Pi (e.g., 94 turns vs 164 on DeepSWE), and cost/latency outcomes diverged sharply across agent harnesses (halving output tokens in Claude Code while increasing runtime 28% in Codex on Terminal-Bench). [S]",
+        "Inference: a direct quality-adjusted efficiency inflection — Layer 4 proprietary pricing power compresses rapidly on verifiable, test-backed workflows where cheap retries beat single-shot accuracy, while net Layer 2a/3 compute demand remains an open elasticity test between Jevons volume expansion and budget-capped enterprise spend.",
+        "Watch: enterprise migration to open models on verifiable coding/security/finance pipelines, Q1 2027 frontier API repricing, and whether open models close the remaining single-attempt consistency and code-quality gap (Snorkel Senior-SWE: 37% of DeepSeek's correct solves cleared quality checks vs 47% for Kimi K3.1 Pro)."
+      ],
+      "counterView": "Fireworks AI is a commercial open-model inference host with an incentive to highlight open-model cost wins; closed frontier models still lead on single-attempt consistency (pass@all), higher-severity vulnerability precision (PWNBench), and engineering-standard quality (Senior-SWE), which remain decisive when automated verification is weak.",
+      "sources": [
+        {
+          "name": "Fireworks AI — Open models are rapidly changing the economics of building AI agents (23 Dec 2026)",
+          "url": "https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261225-02. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-25-samsung-euv-mask-blanks-hoya",
+      "sourceId": "A-20261225-03",
+      "date": "2026-12-25",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Samsung enters ECN to qualify S&S Tech EUV mask blanks as Hoya strains to meet a projected 25%/yr EUV blank demand surge",
+      "layers": [
+        "2d"
+      ],
+      "primaryLayer": "2d",
+      "verdict": "watch",
+      "bullets": [
+        "The Elec exclusive (25 Dec 2026, Korean trade press citing industry sources; single evidence family, unconfirmed by companies): Samsung Electronics has entered an engineering change notice (ECN) process and will run a second 4nm foundry-line evaluation of S&S Tech's domestic EUV mask blanks in February 2027, with industry sources expecting first mass-production revenue in 2027. [S]",
+        "Samsung currently sources more than 90% of its EUV mask blanks — estimated at roughly 5,500 units in 2026 — from Japan's Hoya, and internally projects approximately 25% annual consumption growth over the next three years. [S]",
+        "In September 2026, Samsung asked Hoya to expand supplies ahead of the 2027 surge, but Hoya indicated it would be difficult to fully accommodate the request amid rising demand from other semiconductor manufacturers. [S]",
+        "Why underappreciated: a two-sided Layer 2d physical signal — Hoya's capacity strain across chipmakers is bottom-up evidence that leading-edge EUV wafer and mask utilization is accelerating into 2027, while at the same time showing how tight Japanese sub-component duopolies (Hoya and AGC in EUV blanks) trigger customer-sponsored second-sourcing once supply tightens.",
+        "Inference: supports underlying physical EUV utilization in 2d even amid export-control policy noise, while illustrating supply elasticity in 2d consumables and materials where bottlenecks invite qualified second sources over a 1-to-2-year horizon.",
+        "Watch: outcome of S&S Tech's February 2027 4nm ECN trial, any Hoya or AGC EUV blank capacity expansion commentary, and leading-edge foundry EUV mask-layer trends on 2nm and 4nm ramps."
+      ],
+      "counterView": "Single unconfirmed Korean trade-press report; roughly half of S&S Tech's submitted blanks failed particle-defect tolerances in its April 2026 evaluation, and passing a 4nm ECN does not guarantee high-yield qualification at 2nm or rapid share loss for Hoya and AGC.",
+      "sources": [
+        {
+          "name": "The Elec — Samsung Nears Adoption of Domestic EUV Mask Blanks (25 Dec 2026)",
+          "url": "https://www.thelec.net/news/articleView.html?idxno=16767"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261225-03. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-25-trendforce-hbm-2027-share-pricing",
+      "sourceId": "A-20261225-01",
+      "date": "2026-12-25",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "TrendForce projects Samsung reclaiming HBM revenue leadership in 2027 (40% vs SK hynix 32%) as anchor-buyer pricing caps SK hynix upside",
+      "layers": [
+        "2b",
+        "2a"
+      ],
+      "primaryLayer": "2b",
+      "verdict": "watch",
+      "bullets": [
+        "TrendForce research (24 Dec 2026): projects Samsung's HBM revenue share rising from 34% in 2026 to 40% in 2027, overtaking SK hynix (falling from 45% to 32%), while Micron edges up from 21% to 23%. [S]",
+        "The shift is driven by contract pricing as much as volume: TrendForce notes SK hynix's long-standing strategic supply arrangements with NVIDIA have resulted in slightly lower HBM4 pricing than peers, constraining blended HBM contract price growth given NVIDIA's high share of its shipments. [S]",
+        "Meanwhile, Samsung's stable HBM4 performance alongside the 2027 ramp of NVIDIA's Rubin Ultra, AMD's MI500 series, and Google ASIC HBM3e demand — plus Micron's higher-end price quotes across NVIDIA and AI ASIC customers — support stronger revenue growth in a still-tight 2027 HBM market. [S]",
+        "Why underappreciated: consensus treats SK hynix's anchor NVIDIA relationship as an unassailable moat; this highlights the flip side — buyer concentration can cap supplier pricing power even in a tight market, while customer diversification restores ASP capture. It also underscores the divergence between tight HBM contract pricing and softening commodity DRAM spot prices.",
+        "Inference: reinforces that 2b HBM leadership is contestable across product transitions rather than a permanent monopoly, and that value capture depends on customer mix as much as technical lead.",
+        "Watch: Q4 2026 and Q1 2027 memory earnings disclosures on HBM4 contract pricing, Samsung HBM4 volume yield milestones on Rubin Ultra and MI500, and whether HBM tightness holds if commodity DRAM softness deepens."
+      ],
+      "counterView": "Single market-research forecast (TrendForce, 24 Dec) for 2027 revenue share — actual share depends on Samsung sustaining HBM4 yields at volume and Rubin Ultra ramp timing, while SK hynix retains high HBM4 mix and volume scale.",
+      "sources": [
+        {
+          "name": "TrendForce — Samsung Poised to Reclaim HBM Revenue Leadership in 2027 (24 Dec 2026)",
+          "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261225-01. Clock time was not recorded, so sentAt is null."
     }
   ]
 }
