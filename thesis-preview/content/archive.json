@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-26T09:24:51+01:00",
+    "generatedAt": "2026-12-26T10:57:55+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-12-26",
@@ -13,13 +13,13 @@
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
       "scout": 59,
-      "brief": 23,
+      "brief": 24,
       "thesis-change": 3,
       "evening": 16,
       "thinkers": 5,
       "alert": 2
     },
-    "messageCount": 108
+    "messageCount": 109
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4703,6 +4703,74 @@
         {
           "name": "Farside BTC ETF Flows (24 Dec 2026)",
           "url": "https://farside.co.uk/btc/"
+        }
+      ],
+      "provenance": "Advisor message as sent."
+    },
+    {
+      "id": "brief-2026-12-26",
+      "date": "2026-12-26",
+      "sentAt": "2026-12-26T11:00:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "brief",
+      "title": "Bitcoin ETF five-day flows flip positive on Christmas Eve; Beijing warns of supply-chain chaos over S.6088",
+      "layers": [
+        "2d",
+        "2a",
+        "2b",
+        "1a"
+      ],
+      "primaryLayer": "2d",
+      "verdict": "watch",
+      "bullets": [
+        "Sublayer pulse — Tightening: 1a power and grid (PJM operations leadership warned of temporary controlled outages after the 16,313 megawatt capacity shortfall) and 2d / 2a policy risk (presidential pledge to sign S.6088 met by a formal Chinese Commerce Ministry warning on 25 Dec). Weakening: 2b commodity DRAM spot (DDR5 16Gb down 19.18% over 30 days, DDR4 16Gb down 17.09%, TrendForce 24 Dec) and raw memory-capacity advantages in 2a as looped and compressed-KV inference architectures emerge. Stabilizing: Bitcoin institutional flows (five-day US spot ETF sum turned positive) and 2a GPU rentals (H100 neocloud 3.12 and hyperscaler 7.14 dollars per GPU-hour, Silicon Data 25 Dec). [S][C]",
+        "Crypto institutional bid stabilizing: US spot Bitcoin ETFs drew 281.7 million dollars of net inflows on 24 Dec (Fidelity FBTC 140.8 million, BlackRock IBIT 135.7 million, Bitwise BITB 5.2 million), flipping the five-day sum to positive 20.2 million dollars from negative 1.11 billion dollars in the prior five-day window (Farside). Bitcoin trades near 48,832 dollars (OKX, 26 Dec; Mayer Multiple 0.713, drawdown negative 49.63% from 365-day high, Fear and Greed 15). Separately, Bybit froze roughly 604,095 USDC on 26 Dec tied to Coinbase's Christmas Day deposit-processing exploit, where customer funds remained unaffected (Salus Security). [S][C]",
+        "S.6088 and Beijing retaliation risk: Congress.gov still lists S.6088 (Export Controls Modernization Act / MATCH Act) as Presented to President (21 Dec, signing window through 1 Jan 2027), after President Trump told NBC News on 24 Dec he will sign it without a veto. On 25 Dec, China's Ministry of Commerce warned that implementation will cause tremendous shocks and chaos and interferes with other countries' sovereignty (targeting allied equipment alignment), alongside Reuters reporting that Beijing weighed curbs on foreign-made chipmaking equipment containing Chinese rare earths and S.6088's ten-year enforcement window. [S]",
+        "Quality-adjusted efficiency and foundry toll check: Counterpoint's Q3 2026 Foundry 2.0 tracker reached 109.4 billion dollars (+31.5% year-over-year), with TSMC at 46.7 billion dollars (+41% year-over-year, 75% pure-play share) and silicon photonics breaking out. Meanwhile, SemiAnalysis InferenceX AgentX (25 Dec) showed Z.ai's Loop Transformer GLM-5.4 gave NVIDIA GB300 NVL72 a 2.67x cost edge over AMD MI355X, and arXiv's 'The 2KB Token' (24 Dec) compressed cross-layer KV cache 64 to 72 times for up to 5.25x decode throughput — reinforcing the 2d foundry toll while testing pure memory-capacity leads in 2a. [S]",
+        "1a power scarcity follow-through: PJM's Senior Vice President of Operations warned its 67-million-person region must prepare for temporary controlled outages until new generation and transmission catch up, while Jefferies estimated SpaceX could add roughly 10 gigawatts of data-center power load in 2027 (broker estimate, not contracted utility revenue). [S][E]",
+        "Key catalysts ahead (Europe/Paris): US markets reopen Mon 28 Dec (first full session to price S.6088 plus MOFCOM); Dec FOMC Minutes Wed 30 Dec 20:00 (from the 12-0 hike to 4.00-4.25% and 4.6% end-2027 median); US Jobless Claims Thu 31 Dec 14:30; S.6088 signing deadline Fri 1 Jan; 120th US Congress Sun 3 Jan; US ISM Manufacturing and JOLTS Tue 5 Jan 16:00. [S]"
+      ],
+      "counterView": "One holiday-session Bitcoin ETF inflow does not erase 2.96 billion dollars of 30-day outflows ahead of hawkish Dec FOMC minutes and 85% January Fed hike odds; on chips, the extended US-China tariff truce (23 Dec), Commerce waiver levers, and muted Christmas Eve closes suggest Beijing's warning may prove pre-signing leverage rather than immediate rare-earth embargoes.",
+      "sources": [
+        {
+          "name": "Farside — BTC ETF Flows (24 Dec)",
+          "url": "https://farside.co.uk/btc/"
+        },
+        {
+          "name": "Crypto Economy — US Spot Bitcoin ETF Flows (25 Dec)",
+          "url": "https://crypto-economy.com/bitcoin-etf-flows/"
+        },
+        {
+          "name": "MOFCOM — Statement on US Export Controls Modernization Act (25 Dec)",
+          "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html?ref=theglobalvoice.com"
+        },
+        {
+          "name": "BBC — China warns of global economic chaos over US chip law (25 Dec)",
+          "url": "https://www.bbc.com/news/articles/c9x22ny8pjpno"
+        },
+        {
+          "name": "Reuters — China weighs rare earth export curbs over US chip bill (23 Dec)",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+        },
+        {
+          "name": "TrendForce — DRAM Spot Prices (24 Dec)",
+          "url": "https://www.trendforce.com/price/dram/dram_spot"
+        },
+        {
+          "name": "PJM Operations Statement on Controlled Outages (X)",
+          "url": "https://x.com/pjminterconnect/status/2133290590817161309"
+        },
+        {
+          "name": "Salus Security — Coinbase Exploit USDC Freeze (26 Dec)",
+          "url": "https://x.com/salus_sec/status/2136705763976401127"
+        },
+        {
+          "name": "Lirunex — Week Ahead Dec FOMC Minutes (25 Dec)",
+          "url": "https://lirunex.com/week-ahead-december-fomc-minutes/"
+        },
+        {
+          "name": "BLS — January 2027 Release Schedule",
+          "url": "https://www.bls.gov/schedule/2027/01_sched.htm"
         }
       ],
       "provenance": "Advisor message as sent."
