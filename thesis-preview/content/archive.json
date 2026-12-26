@@ -3,23 +3,23 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-25T21:23:24+01:00",
+    "generatedAt": "2026-12-26T09:24:51+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-12-25",
-      "label": "17 Nov–25 Dec 2026, Europe/Paris",
+      "to": "2026-12-26",
+      "label": "17 Nov–26 Dec 2026, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 56,
+      "scout": 59,
       "brief": 23,
       "thesis-change": 3,
       "evening": 16,
       "thinkers": 5,
       "alert": 2
     },
-    "messageCount": 105
+    "messageCount": 108
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4706,6 +4706,112 @@
         }
       ],
       "provenance": "Advisor message as sent."
+    },
+    {
+      "id": "scout-2026-12-26-2kb-token-kv-cache-compression",
+      "sourceId": "A-20261226-03",
+      "date": "2026-12-26",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "'The 2KB Token' (arXiv:2612.40502) compresses cross-layer KV cache 64-72x into a fused Triton int4 kernel, lifting decode throughput up to 5.25x",
+      "layers": [
+        "2b",
+        "3a",
+        "4"
+      ],
+      "primaryLayer": "2b",
+      "verdict": "watch",
+      "bullets": [
+        "arXiv:2612.40502v1 (24 Dec 2026, Hashgrid / University of Bucharest, open-source KVBits backend) compresses all layers' keys and values for one token 64-72x (from 131-147 KB in bf16 down to a single shared 2 KB int4 code) and attends to it directly inside a fused Triton kernel without unpacking back to bf16, cutting per-layer memory traffic 2.67x below bf16. [S]",
+        "Keeping model parameters frozen, the lightweight linear encoder and decoder are trained offline in a few hours on a single GPU via self-distilled KL healing. [S]",
+        "Across Qwen3-4B and Llama-3.1-8B-Instruct, it retains 98.8-99.3% of exact bf16 accuracy on 8-task LongBench, matches bf16 on 32k RULER needle retrieval, composes with SnapKV to 1 KB per token (144x) with zero reported accuracy drop, and unlocks 21-32x larger batches and 2.0-5.25x higher peak decode throughput on a single 24 GB L4 GPU. [S]",
+        "Why underappreciated: directly probes the 2b memory assumption that long-context agentic inference requires KV cache capacity scaling linearly with layers times context length.",
+        "Inference: early quality-adjusted efficiency watch item — does not alter near-term 2b HBM tightness, but if cross-layer fused-kernel KV compression generalizes to frontier MoEs, long-context serving could require far less HBM capacity per concurrent user.",
+        "Watch: independent replication on 70B-to-700B+ MoE models (including architectures that already use MLA or looped KV reuse) and multi-turn coding and reasoning benchmarks."
+      ],
+      "counterView": "Tested only on small dense models (4B and 8B) and requires offline per-model encoder training; frontier MoEs already compress KV caches aggressively via MLA or looped KV reuse, so marginal gains at frontier scale may be far smaller than 64x — and cheaper context can induce Jevons expansion rather than lower HBM spend.",
+      "sources": [
+        {
+          "name": "arXiv:2612.40502 — The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache (24 Dec 2026)",
+          "url": "https://arxiv.org/abs/2612.40502"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261226-03. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-26-counterpoint-foundry20-tsmc-photonics",
+      "sourceId": "A-20261226-02",
+      "date": "2026-12-26",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Counterpoint Q3 2026 Foundry 2.0 reaches 109.4 billion dollars (+31.5% y/y) as TSMC holds 75% pure-play share and silicon photonics breaks out",
+      "layers": [
+        "2d",
+        "2c"
+      ],
+      "primaryLayer": "2d",
+      "verdict": "strengthens",
+      "bullets": [
+        "Counterpoint Research's Q3 2026 Foundry 2.0 tracker (23 Dec 2026) puts total Foundry 2.0 revenue at 109.4 billion dollars (+31.5% y/y): pure-play foundries 62.3 billion dollars (+36%), non-memory IDMs 31.7 billion dollars (+25%), and OSAT providers 14.7 billion dollars (+30%). [S]",
+        "TSMC reached 46.7 billion dollars (+41% y/y, ~75% pure-play share) with N3 its largest node; it is ramping N2 while converting N5 tools in Tainan to N3 and outsourcing more CoWoS back-end work to Amkor and SPIL. Its Q4 guidance midpoint of 53.3 billion dollars (+58% y/y) puts it on track for roughly 90% of Q4 incremental pure-play revenue. [S]",
+        "Underneath the headline, silicon photonics emerged as a distinct specialty-foundry growth engine: optical products reached roughly 45% of Tower Semiconductor's revenue, and GlobalFoundries guides around 500 million dollars in 2026 silicon photonics revenue. ASE grew 42% as industry advanced-packaging capacity expands roughly 80% in 2026. [S]",
+        "Why underappreciated: published just before Christmas, the report shows two simultaneous shifts — leading-edge 2d value capture continues to concentrate at TSMC even as non-TSMC growth broadens (9% in Q1 to 18% in Q2 to 22% in Q3), while 2c silicon photonics is now large enough to move foundry P&Ls.",
+        "Watch: N2 margin ramp and OSAT CoWoS outsourcing commentary in TSMC's January 2027 print, plus 2027 silicon photonics revenue guidance from Tower Semi and GlobalFoundries."
+      ],
+      "counterView": "Non-TSMC foundry growth is accelerating (22% y/y, SMIC up ~34%, Intel Foundry external revenue up from 32 million to 411 million dollars y/y) and ~80% industry advanced-packaging capacity expansion in 2026 could soften 2d packaging pricing power into 2027 if AI accelerator shipments pause.",
+      "sources": [
+        {
+          "name": "Counterpoint Research — Foundry 2.0 Revenue Reaches 109 Billion Dollars in Q3 2026 (23 Dec 2026)",
+          "url": "https://counterpointresearch.com/en/insights/foundry-20-revenue-reaches-109-billion-in-as-ai-lifts-the-whole-chain-and-tsmc"
+        },
+        {
+          "name": "TheElec — TSMC to Capture 90% of Fourth-Quarter Foundry Growth (25 Dec 2026)",
+          "url": "https://www.thelec.net/news/articleView.html?idxno=16782"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261226-02. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-26-loop-transformer-agentx-cost-inversion",
+      "sourceId": "A-20261226-01",
+      "date": "2026-12-26",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Loop Transformers invert the AMD-vs-NVIDIA agentic cost table on InferenceX: GB300 NVL72 beats MI355X by 2.67x on GLM-5.4",
+      "layers": [
+        "2a",
+        "2b",
+        "4"
+      ],
+      "primaryLayer": "2a",
+      "verdict": "watch",
+      "bullets": [
+        "SemiAnalysis InferenceX (25 Dec 2026) added Z.ai's open-parameter 754B Loop Transformer GLM-5.4 (78 physical layers with 28 looped twice to 106 effective layers — the same architectural family SemiAnalysis notes frontier models Anthropic Fable and OpenAI Astra use) to AgentX. [S]",
+        "On hyperscaler FP8 TCO per 1 million total tokens in the AgentX long-context multi-turn scenario, NVIDIA GB300 NVL72 (0.060 dollars, vLLM) and B300 (0.076 dollars, SGLang) beat AMD MI355X (0.160 dollars, vLLM) by 2.67x and 2.11x respectively. [S] [C]",
+        "That flips the pattern on non-looped MoEs in the exact same AgentX table, where MI355X leads or ties GB300 NVL72 at FP4: Amazon Ergo 1.1T (0.011 vs 0.012 dollars) and Muse Spark 816B (0.008 vs 0.013 dollars). [S]",
+        "Why underappreciated: consensus compares accelerators on static MoE FLOPs per dollar, whereas Loop Transformers alter the ratio of memory capacity (storing parameters) to memory bandwidth and compute per forward pass (re-reading physical parameters multiple times per token).",
+        "Inference: reinforces that 2a accelerator leadership is sensitive to frontier model architecture shifts rather than raw HBM capacity alone, and raises the relative importance of 2b memory bandwidth per gigabyte.",
+        "Watch: whether FP4 quantization and ROCm kernel optimization close the 2.67x gap on MI355X over the next 30 to 60 days, and whether custom ASICs (TPUv7, Trainium3) post AgentX numbers on GLM-5.4."
+      ],
+      "counterView": "GLM-5.4 on AgentX is currently FP8-only (GitHub PR 5978 explicitly notes no FP4 on MI355X) and MI355X vLLM ROCm support only merged on 24 Dec, so a large part of the 2.67x gap may reflect day-one software maturity rather than permanent silicon physics.",
+      "sources": [
+        {
+          "name": "SemiAnalysis InferenceX — Frontier Loop Transformer Architecture: GLM-5.4 Live on AgentX (25 Dec 2026)",
+          "url": "https://inferencex.semianalysis.com/news/2026-12-25-glm-5-4-loop-transformer-agentx"
+        },
+        {
+          "name": "SemiAnalysis InferenceX — Agentic Inference Costs Overview",
+          "url": "https://inferencex.semianalysis.com/overview"
+        },
+        {
+          "name": "GitHub — SemiAnalysisAI/InferenceX PR #5978 (MI355X GLM-5.4 vLLM MTP, 24 Dec 2026)",
+          "url": "https://github.com/SemiAnalysisAI/InferenceX/pull/5978"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261226-01. Clock time was not recorded, so sentAt is null."
     }
   ]
 }
