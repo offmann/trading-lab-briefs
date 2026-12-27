@@ -3,23 +3,23 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-26T10:57:55+01:00",
+    "generatedAt": "2026-12-27T09:27:13+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-12-26",
-      "label": "17 Nov–26 Dec 2026, Europe/Paris",
+      "to": "2026-12-27",
+      "label": "17 Nov–27 Dec 2026, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 59,
+      "scout": 61,
       "brief": 24,
       "thesis-change": 3,
       "evening": 16,
       "thinkers": 5,
       "alert": 2
     },
-    "messageCount": 109
+    "messageCount": 111
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4880,6 +4880,76 @@
         }
       ],
       "provenance": "alpha-log.json A-20261226-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-27-ercot-delay-btm-powered-pad-economics",
+      "sourceId": "A-20261227-02",
+      "date": "2026-12-27",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "ERCOT slips Batch Zero grid studies 6 months to Oct 2027 while a Dec 23 SEC 8-K prices BTM powered pads at ~32% yield-on-cost + a 5% IPP equity stake",
+      "layers": [
+        "1d",
+        "1a"
+      ],
+      "primaryLayer": "1d",
+      "verdict": "strengthens",
+      "bullets": [
+        "ERCOT's 17 Dec PUC Open Meeting deck verified 344 Batch Zero Large Loads totaling 180,072 Peak MW (72.8 gigawatts Base + 107.3 gigawatts Studied; 18 loads / 11.2 gigawatts disqualified) and proposed delaying study results 6 months from Apr 9 to Oct 8, 2027 (commitments Dec 7, 2027; final transmission plan Mar 6, 2028; Board approval Apr 2028). [S]",
+        "Six days later, New Era Energy & Digital (NUAI) disclosed in a 23 Dec Form 8-K a 15-year triple-net, take-or-pay lease with an unnamed leading AI company for 180 megawatts of critical IT powered pads in West Texas, backed by a 20-year 207 megawatts firm Vistra/Luminant PPA over an existing registered behind-the-meter private-use network delivering Sept 2027. [S]",
+        "Unit economics [S][C]: 5.2 billion dollars total rent over 15 years (~348 million dollars/yr average, ~1.93 million dollars/IT-MW-yr triple-net with power and opex passed through) on 6 million dollars/MW total Phase 1 capex (1.08 billion dollars) implies ~32.2% average unlevered gross yield-on-cost on powered pads, plus Vistra receives a 5% equity stake in the project subsidiary.",
+        "Supply context [S]: EIA Form EIA-860M (18 Dec) shows only 1,049 megawatts of filed US nuclear capacity uprates nationwide through 2034 (60% in PJM, not yet counting recently announced Constellation/hyperscaler uprate PPAs) — small against PJM's 16.3 gigawatts 2029/30 reliability shortfall.",
+        "Inference: strengthens 1d (interconnection) and 1a (power generation) scarcity — grid queue slippage translates directly into high-30s-type powered-pad economics and equity-like upside for dispatchable IPPs with existing BTM/private-use network positions.",
+        "Watch: ERCOT's Feb 2027 good-cause exception filing and Mar 31, 2027 PUC contested-case rulings (unresolved cases slip Oct 8 further), plus whether NUAI completes the 118.3 million dollars PPA letter-of-credit transfer to the tenant."
+      ],
+      "counterView": "NUAI is a small-cap former helium developer with an undisclosed counterparty, 348 million dollars/yr is a 15-year average lifted by contractual escalators (Year-1 rent is lower), and Sept 2027 powered-pad delivery carries real execution and financing risk; ERCOT's 180.1 gigawatts queue also still embeds speculative load overlap.",
+      "sources": [
+        {
+          "name": "ERCOT Batch Zero Verification & Schedule Deck (PUC Open Meeting, 17 Dec 2026)",
+          "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf"
+        },
+        {
+          "name": "New Era Energy & Digital (NUAI) Form 8-K (23 Dec 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/2028336/0001193125-26-507404.txt"
+        },
+        {
+          "name": "EIA Today in Energy — Planned U.S. Nuclear Uprates Through 2034 (18 Dec 2026)",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261227-02. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-27-skhynix-8hi-hbm4e-12nm-mrmuf",
+      "sourceId": "A-20261227-01",
+      "date": "2026-12-27",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "SK hynix pulls forward 8-High 32GB HBM4E mass production on a 12nm base die + MR-MUF, signaling a shift toward more 8-High cubes",
+      "layers": [
+        "2b",
+        "2d",
+        "2a"
+      ],
+      "primaryLayer": "2b",
+      "verdict": "watch",
+      "bullets": [
+        "SK hynix announced completion of development and start of mass production for 8-High 32GB HBM4E (>16 Gbps/pin, >20% better power efficiency vs HBM4), combining 32Gb 1c DRAM dies, a 12nm base die, and Advanced MR-MUF packaging. [S]",
+        "Despite sampling 12-High 48GB HBM4E in June 2026, SK hynix pulled 8-High ahead of schedule, explicitly citing customer requirements shifting toward 8-High stacks and surging HBM cube count as AI algorithmic efficiency improves. [S]",
+        "Why underappreciated: two days after TrendForce projected Samsung overtaking SK hynix in 2027 HBM revenue share (A-20261225-01), SK hynix is shipping qualification-grade HBM4E now on proven 12nm + MR-MUF without waiting on hybrid bonding or leading-edge 3nm/4nm base dies.",
+        "Inference: keeps 2b Memory leadership contested, echoes recent architectural efficiency shifts (Loop Transformers, KV compression) that favor bandwidth and cube count over tallest stacks, and delays forced 2d migration to hybrid bonding or leading-edge logic base dies for standard 8-High HBM4E.",
+        "Watch: whether Samsung's reported March 2027 12-High 48GB HBM4E ramp wins higher-capacity accelerator tiers, whether Custom HBM4E still pulls leading-edge foundry base-die wafers, and Micron's HBM4E stack/base-die disclosure."
+      ],
+      "counterView": "Mass production begins with supplying production-grade units for customer qualification rather than confirmed high-volume revenue or pricing; 12-High and Custom HBM4E may still command the majority of 2027-2028 HBM margin dollars.",
+      "sources": [
+        {
+          "name": "SK hynix PRNewswire release (26 Dec 2026 ET / 27 Dec Seoul)",
+          "url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261227-01. Clock time was not recorded, so sentAt is null."
     }
   ]
 }
