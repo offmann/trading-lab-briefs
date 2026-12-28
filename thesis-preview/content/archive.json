@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-28T08:35:24+01:00",
+    "generatedAt": "2026-12-28T09:23:06+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-12-28",
@@ -12,14 +12,14 @@
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 61,
+      "scout": 63,
       "brief": 24,
       "thesis-change": 3,
       "evening": 16,
       "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 112
+    "messageCount": 114
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -5020,6 +5020,79 @@
         }
       ],
       "provenance": "Advisor message as sent."
+    },
+    {
+      "id": "scout-2026-12-28-china-xingyue-8inch-siph-foundry",
+      "sourceId": "A-20261228-02",
+      "date": "2026-12-28",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "China commissions its first 8-inch silicon photonics mass-production foundry in Suzhou",
+      "layers": [
+        "2c",
+        "3c"
+      ],
+      "primaryLayer": "2c",
+      "verdict": "watch",
+      "bullets": [
+        "Xingyue Photonics (backed by Everbright Photonics and Hengtong Optic-Electric) completed China's first dedicated 8-inch (200mm) 90nm silicon photonics mass-production line in Suzhou on 26 Dec 2026, unveiling its first wafer with completed capacity of 5,000 wafers per month (60,000 per year), nine months after its March 2026 groundbreaking. [S]",
+        "The line integrates low-loss silicon nitride waveguides and germanium/silicon-germanium epitaxy so domestic optical-module designers can prototype, verify, and manufacture photonic integrated circuits onshore rather than outsourcing to overseas foundries. [S]",
+        "Why underappreciated: while headlines focus on US chip-export legislation (S.6088) and advanced logic nodes, compute-constrained Chinese AI clusters rely heavily on high-density optical interconnects to scale across weaker per-chip accelerators.",
+        "Inference: onshore silicon photonics wafer capacity incrementally lowers 2c optical-interconnect chokepoint risk for Chinese cloud and domestic accelerator clusters (3c), though it does not immediately challenge Western 300mm co-packaged optics leaders.",
+        "Watch: actual volume-shipment timelines and yields in 2027, whether domestic InP laser supply scales in parallel, and any spillover into 800G/1.6T pluggable transceiver pricing."
+      ],
+      "counterView": "An 8-inch 90nm line trails 12-inch (300mm) 45nm/65nm silicon photonics platforms at leading global foundries, volume shipment dates and yields remain undisclosed, and domestic high-power laser sources are still a separate bottleneck.",
+      "sources": [
+        {
+          "name": "XenoSpectrum (citing Securities Times & Suzhou High-tech Zone, 26 Dec 2026)",
+          "url": "https://xenospectrum.com/en/suzhou-silicon-photonics-wafer-line/"
+        },
+        {
+          "name": "Shanghai Metals Market (28 Dec 2026)",
+          "url": "https://news.metal.com/newscontent/ONZMRKS5U2SPUGKFGAOTQNDJQWOH2JVKLZ42T7Q-chinas-first-8-inch-silicon-photonics-line-starts-operation-in-suzhou"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261228-02. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-28-memory-7yr-ltas-vs-spot",
+      "sourceId": "A-20261228-01",
+      "date": "2026-12-28",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Contracted AI memory stretches to 7-year deposit-backed order books even as spot DRAM falls",
+      "layers": [
+        "2b",
+        "2a",
+        "2d"
+      ],
+      "primaryLayer": "2b",
+      "verdict": "watch",
+      "bullets": [
+        "Micron's Q1 FY27 10-Q (filed 18 Dec, as of 3 Dec 2026) shows remaining performance obligations reached 172 billion USD, with about 25 percent expected over 12 months and the rest extending within seven years; customer cash deposits (contract liabilities) more than doubled in one quarter from 12.91 billion USD to 26.69 billion USD (13.78 billion USD collected in Q1 alone, mostly repayable 2028–2033) alongside third-party letters of credit. [S]",
+        "Seoul Economic Daily (24 Dec) reports Samsung Electronics and SK hynix similarly extended memory long-term agreements with Big Tech buyers from five years to seven years through 2033, while Broadcom's FY26 10-K (filed 16 Dec, as of 1 Nov 2026) discloses 130.47 billion USD in unconditional, legally binding purchase commitments heavily concentrated in FY28 (96.50 billion USD vs 27.32 billion USD in FY27). [S]",
+        "Why underappreciated: spot DDR5 and DDR4 prices dropped roughly 17 to 19 percent over 30 days through 24 Dec, looking like a classic memory-cycle peak, yet primary SEC filings show contracted AI memory converting into multi-year, deposit-financed capacity locks.",
+        "Inference: 2b Memory is bifurcating between softening commodity spot pricing and utility-like contracted AI supply; that cushions near-term 2d wafer and equipment utilization while shifting cyclical inventory-commitment risk onto custom-silicon integrators (2a) carrying massive FY28 take-or-pay obligations.",
+        "Watch: whether Q4 earnings from Samsung and SK hynix confirm deposit-backed 7-year backlogs, whether spot DRAM weakness spills into Q1/Q2 2027 contract pricing, and whether end-user AI revenue justifies 2028–2033 committed volumes."
+      ],
+      "counterView": "Multi-year contracts and 13.78 billion USD of quarterly customer deposits can reflect shortage panic and double-booking rather than verified 2030–2033 end-user demand, while longer price-banded deals may cap peak memory margins and leave custom-chip buyers exposed if AI capex slows.",
+      "sources": [
+        {
+          "name": "Micron Q1 FY27 Form 10-Q (SEC EDGAR, 18 Dec 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+        },
+        {
+          "name": "Broadcom FY26 Form 10-K (SEC EDGAR, 16 Dec 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+        },
+        {
+          "name": "Seoul Economic Daily (24 Dec 2026)",
+          "url": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261228-01. Clock time was not recorded, so sentAt is null."
     }
   ]
 }
