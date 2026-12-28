@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-28T09:23:06+01:00",
+    "generatedAt": "2026-12-28T10:50:38+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-12-28",
@@ -13,13 +13,13 @@
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
       "scout": 63,
-      "brief": 24,
+      "brief": 25,
       "thesis-change": 3,
       "evening": 16,
       "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 114
+    "messageCount": 115
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4950,6 +4950,65 @@
         }
       ],
       "provenance": "alpha-log.json A-20261227-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "brief-2026-12-28",
+      "date": "2026-12-28",
+      "sentAt": "2026-12-28T10:55:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "brief",
+      "title": "S.6088 becomes law Jan 1 without signature as ASML dips in Europe; 2b memory splits between falling spot and 8-High HBM4E efficiency",
+      "layers": [
+        "2d",
+        "2b",
+        "2a",
+        "1a"
+      ],
+      "primaryLayer": "2d",
+      "verdict": "watch",
+      "bullets": [
+        "Sublayer pulse — Tightening: 2d and 2a policy risk (Trump announced on 27 Dec he will not sign S.6088 but will let it become law automatically on 1 Jan 2027; ASML traded down 3.15% in morning Amsterdam trading on 28 Dec) and 1a power scarcity (PJM's 2029/2030 auction fell 16,313 megawatts short at the federally approved cap; Constellation Energy's 22 Dec 8-K confirmed full clearance of its 18,625 megawatts of PJM capacity). Shifting: 2b commodity DRAM spot remains in rollover (DDR5 16Gb down 18.51% and DDR4 16Gb down 15.82% over 30 days, TrendForce 28 Dec), while SK hynix's early mass production of 8-High 32GB HBM4E highlights buyer cost-and-power engineering. Stabilizing: Bitcoin five-day US spot ETF flows hold positive at 20.2 million dollars alongside H100 neocloud rentals at 3.14 dollars per GPU-hour (Silicon Data 27 Dec). [S][C]",
+        "S.6088 enacted unsigned: On 27 Dec, President Trump called the Export Controls Modernization Act misguided in a 495-word statement yet declared he will allow it to move forward without his signature, starting the 150-day allied consultation clock under MATCH on 1 Jan 2027. JPMorgan estimates roughly 10% 2028 revenue risk for ASML, with China accounting for about 20% of its 2026 business. Statutory passage raises compliance and servicing friction across 2d equipment and 2a compute, though executive hostility signals broad reliance on Commerce waiver discretion. [S]",
+        "2b memory bifurcation and quality-adjusted efficiency: On 27 Dec, SK hynix announced early mass production of 8-High 32GB HBM4E delivering over 16 gigabits per second per pin and more than 20% better power efficiency, noting customer demand is shifting toward 8-High over 12-High stacks. Paired with Micron's Q1 FY27 10-Q showing 172 billion dollars in remaining performance obligations and 26.69 billion dollars in customer deposits, plus Broadcom's 130.47 billion dollars in unconditional purchase commitments (96.50 billion dollars in FY28), contracted AI memory looks utility-like even as commodity spot prices roll over — shifting cyclical take-or-pay risk onto 2a custom-silicon integrators if 2028 end-user AI revenue lags. [S]",
+        "1a power scarcity vs regulatory cap: PJM's 2029/2030 Base Residual Auction cleared 131,466 megawatts — a 16,313 megawatt shortfall, more than double the prior two auctions — at the 337.83 dollars per megawatt-day federal price cap. Constellation Energy's 8-K confirmed all its PJM plants cleared, underscoring physical grid tightness while confirming regulators will cap merchant auction windfalls and push upside toward bilateral hyperscaler power purchase agreements. [S]",
+        "Crypto institutional bid check: Bitcoin trades near 48,369 dollars (OKX, 28 Dec; Mayer Multiple 0.707, drawdown negative 50.11% from its 365-day high, Fear and Greed 13), with five-day US spot ETF flows staying positive at 20.2 million dollars after 24 Dec's 281.7 million dollar inflow (Farside). Monday's US reopen tests whether institutional inflows persist into year-end. [S][C]"
+      ],
+      "counterView": "Executive opposition to S.6088 could translate into generous Commerce waivers that soften allied tool curbs, while multi-year memory deposits and seven-year agreements could reflect peak-shortage double-booking if spot DRAM weakness bleeds into 2027 contract pricing.",
+      "sources": [
+        {
+          "name": "Al Jazeera (S.6088 Dec 28)",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+        },
+        {
+          "name": "DutchNews (ASML / MATCH Act)",
+          "url": "https://www.dutchnews.nl/2026/12/trump-refuses-to-sign-chip-bill-hitting-asml-but-wont-block-it/"
+        },
+        {
+          "name": "SK hynix Newsroom (8-High HBM4E)",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+        },
+        {
+          "name": "PJM Inside Lines (2029/2030 BRA)",
+          "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
+        },
+        {
+          "name": "Constellation Energy 8-K (22 Dec)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/0001868275-26-000134.txt"
+        },
+        {
+          "name": "TrendForce DRAM Spot",
+          "url": "https://www.trendforce.com/price/dram/dram_spot"
+        },
+        {
+          "name": "Farside Bitcoin ETF Flows",
+          "url": "https://farside.co.uk/btc/"
+        },
+        {
+          "name": "Silicon Data H100 Index",
+          "url": "https://www.silicondata.com/products/silicon-index/h100"
+        }
+      ],
+      "provenance": "Advisor message as sent."
     },
     {
       "id": "thinkers-2026-12-28",
