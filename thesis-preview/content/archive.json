@@ -3,11 +3,11 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-27T09:27:13+01:00",
+    "generatedAt": "2026-12-28T08:35:24+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-12-27",
-      "label": "17 Nov–27 Dec 2026, Europe/Paris",
+      "to": "2026-12-28",
+      "label": "17 Nov–28 Dec 2026, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
@@ -16,10 +16,10 @@
       "brief": 24,
       "thesis-change": 3,
       "evening": 16,
-      "thinkers": 5,
+      "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 111
+    "messageCount": 112
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -4950,6 +4950,76 @@
         }
       ],
       "provenance": "alpha-log.json A-20261227-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "thinkers-2026-12-28",
+      "date": "2026-12-28",
+      "sentAt": "2026-12-28T08:40:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "thinkers",
+      "title": "Thinkers scan: US chip-export law takes effect Jan 1, Nvidia weighs GPU rentals, and PJM falls 16 gigawatts short",
+      "layers": [
+        "1a",
+        "1b",
+        "2a",
+        "2b",
+        "2c",
+        "3a",
+        "4"
+      ],
+      "primaryLayer": "2a",
+      "verdict": "watch",
+      "bullets": [
+        "Challenges · SemiAnalysis & enactment reports: Congress passed S.6088 (Export Controls Modernization Act) unanimously and Trump said Dec 27 he will let it become law Jan 1 without signing; SemiAnalysis warns of China retaliation on rare earths, magnets, PCB and optics, while EU/Dutch officials protested extraterritorial tool curbs (analysts estimate ~10% ASML revenue risk). https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+        "Mixed / Challenges · Gavin Baker vs Bernstein on Nvidia's floated GPU-rental model: Baker argues renting doubles value per GW and removes circular-financing wrappers, while Bernstein warns renting shifts hardware-obsolescence and utilization risk onto Nvidia's balance sheet and rivals hyperscaler customers. https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+        "Agrees (with cap caveat) · PJM 2029/2030 capacity auction (Dec 22): cleared 131,466 megawatts — a 16,313 megawatts shortfall (>2x prior two auctions) at the 337.83 dollars/MW-day federal price cap (594 dollars uncapped). Confirms acute physical scarcity, but the cap proves regulators limit merchant upside and generator results diverged. https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+        "Challenges · SK hynix / TrendForce (Dec 28): early HBM4E mass production pivots to 8-High (32GB, >20% more power-efficient) over 12-High as NVIDIA and custom-ASIC buyers respond to soaring memory prices — showing efficiency and cost engineering actively pushing back on linear hardware scaling. https://www.trendforce.com/news/2026/12/28/news-sk-hynix-hits-hbm4e-mass-production-milestone-betting-on-8-high-over-12-high-as-nvidia-demand-reportedly-shifts/",
+        "Mixed · Michael Burry (Dec 21) & CEPR's Dean Baker (Dec 21): Burry says an Anthropic short is 'getting close' on model commoditization and a 2027 bubble unwind, while Baker floats a Superfund-style liability regime for AI cyber externalities. https://unusualwhales.com/news/michael-burry-anthropic-short-ai-bubble-stock-2026-12-21"
+      ],
+      "counterView": "The '2027 AI bubble burst' bear call is now crowded consensus (Burry, Apollo's Sløk, CEPR), and Trump's non-signature plus BIS staffing limits may soften S.6088 enforcement; meanwhile physical scarcity remains backed by hard data (PJM's 16.3-GW shortfall and Micron's 172 billion dollars contracted backlog).",
+      "sources": [
+        {
+          "name": "SemiAnalysis: Congress Is Sleepwalking Into War With China",
+          "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"
+        },
+        {
+          "name": "The Guardian on S.6088 non-veto",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
+        },
+        {
+          "name": "Korea Herald on Jan 1 law & Beijing probes",
+          "url": "https://biz.heraldcorp.com/article/10981354"
+        },
+        {
+          "name": "Gavin Baker on Nvidia rental model",
+          "url": "https://x.com/GavinSBaker/status/2135366094638497956"
+        },
+        {
+          "name": "SCMP on Bernstein Nvidia rental analysis",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein"
+        },
+        {
+          "name": "PJM Inside Lines: 2029/2030 BRA",
+          "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
+        },
+        {
+          "name": "Utility Dive on PJM 16-GW shortfall",
+          "url": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/"
+        },
+        {
+          "name": "TrendForce on SK hynix HBM4E 8-High pivot",
+          "url": "https://www.trendforce.com/news/2026/12/28/news-sk-hynix-hits-hbm4e-mass-production-milestone-betting-on-8-high-over-12-high-as-nvidia-demand-reportedly-shifts/"
+        },
+        {
+          "name": "Unusual Whales on Burry Anthropic short",
+          "url": "https://unusualwhales.com/news/michael-burry-anthropic-short-ai-bubble-stock-2026-12-21"
+        },
+        {
+          "name": "CEPR AI Bubble Monitor #28",
+          "url": "https://cepr.net/publications/ai-bubble-monitor/"
+        }
+      ],
+      "provenance": "Advisor message as sent."
     }
   ]
 }
