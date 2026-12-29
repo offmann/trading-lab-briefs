@@ -3,23 +3,23 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-28T10:50:38+01:00",
+    "generatedAt": "2026-12-29T09:26:56+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-12-28",
-      "label": "17 Nov–28 Dec 2026, Europe/Paris",
+      "to": "2026-12-29",
+      "label": "17 Nov–29 Dec 2026, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 63,
+      "scout": 66,
       "brief": 25,
       "thesis-change": 3,
       "evening": 16,
       "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 115
+    "messageCount": 118
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -5152,6 +5152,107 @@
         }
       ],
       "provenance": "alpha-log.json A-20261228-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-29-1p6t-optical-dsp-bottleneck",
+      "sourceId": "A-20261229-02",
+      "date": "2026-12-29",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "1.6T optical transceiver spot prices jump 25–30% as 3nm/5nm optical DSPs tighten",
+      "layers": [
+        "2c",
+        "2d",
+        "2a"
+      ],
+      "primaryLayer": "2c",
+      "verdict": "watch",
+      "bullets": [
+        "China Securities Net (29 Dec 2026, syndicated by TrendForce and Sina Finance; single Chinese trade-press family) reports component shortages have lifted spot optical transceiver prices by ~10% for 800G and 25–30% for 1.6T modules on urgent distribution orders. [S]",
+        "Moving from 100G to 200G per lane (8x200G for 1.6T) makes 3nm/5nm high-speed optical digital signal processors (DSPs) the binding bottleneck (cited by module maker HGTECH), where Marvell (60–70% share) and Broadcom (20–30%) control ~90% of high-end supply while competing for tight TSMC 3nm/5nm wafers. [S]",
+        "Why underappreciated: consensus treats 2c optics as an EML laser or Chinese module-assembly story (Chinese firms hold ~56% of global module share per TrendForce), whereas a 3nm/5nm DSP choke point concentrates pricing power in US silicon duopolists and adds demand onto 2d leading-edge foundry capacity.",
+        "Watch: whether Q1 2027 hyperscaler contract quotes follow spot distribution hikes, TSMC's January earnings call on 3nm/5nm allocation and pricing, and Marvell/Broadcom optical DSP lead-time commentary."
+      ],
+      "counterView": "Single unverified Chinese trade-press family; price hikes are not universal and center on urgent spot distribution quotes rather than hyperscaler contracts, while linear-drive pluggable optics (LPO) and co-packaged optics (CPO) explicitly aim to shrink or eliminate DSP content per link over time.",
+      "sources": [
+        {
+          "name": "TrendForce",
+          "url": "https://www.trendforce.com/news/2026/12/29/news-optical-transceiver-prices-climb-as-dsp-supply-tightens-with-1-6t-modules-reportedly-up-to-30-higher/"
+        },
+        {
+          "name": "Sina Finance",
+          "url": "https://finance.sina.com.cn/money/future/indu/2026-12-29/doc-inkfuexq5692629.shtml"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261229-02. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-29-hbm-euv-footprint-isc-sockets",
+      "sourceId": "A-20261229-01",
+      "date": "2026-12-29",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "HBM drives ~58% of Nvidia's EUV footprint as ISC's HBM4E socket surge confirms upstream pull",
+      "layers": [
+        "2d",
+        "2b",
+        "2a"
+      ],
+      "primaryLayer": "2d",
+      "verdict": "strengthens",
+      "bullets": [
+        "Epoch AI's exposure-count study (22 Dec 2026) estimates Nvidia AI chips rose from ~1% of world EUV capacity in 2023 (0.7 million exposures) to 6.8–7.9% in 2026 (13 million exposures, +1.7x y/y vs 1.25x global EUV capacity growth), reaching 8.66% by Q2 2027 (5th–95th percentile: 6.40–11.60%). [E]",
+        "HBM accounts for 5.03% of world EUV capacity in Q2 2027 vs 3.63% for logic dies (~58% of Nvidia's EUV demand and ~60% of the 2023–2026 increase) — before Micron folds EUV into HBM4E in 2027. [E][S]",
+        "Independently, Korean test-socket leader ISC disclosed on 28 Dec (TheElec 29 Dec) a 16.3% hike to Q4 2026 revenue guidance to 107 billion won (102–112 billion won range; prior record 72.9 billion won in Q2 2026) and raised FY26 to 320 billion won (+4.9%), citing HBM4E mass-production test sockets for a domestic memory maker and North American big tech. [S]",
+        "Why underappreciated: market frames 2d lithography as a logic-node story and worries about falling spot commodity DRAM, yet AI memory intensity is itself a compounding 2d EUV and test-consumables driver.",
+        "Watch: ASML Q4 memory-vs-logic EUV bookings split, Micron's 2027 HBM4E EUV ramp, and whether ISC's Q4 operating profit beats its unchanged 33.3 billion won guide."
+      ],
+      "counterView": "Epoch's capacity shares are model estimates with a wide Q2 2027 band (6.4–11.6%) tied to Nvidia shipment assumptions; ISC kept Q4 operating profit guidance flat at 33.3 billion won, and weaker non-AI DRAM capex or wider 8-High HBM4E adoption could still soften overall memory EUV tool orders.",
+      "sources": [
+        {
+          "name": "Epoch AI",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        },
+        {
+          "name": "TheElec",
+          "url": "https://www.thelec.net/news/articleView.html?idxno=16812"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261229-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-29-mrna-3927-pivotal-intracellular-mrna",
+      "sourceId": "A-20261229-03",
+      "date": "2026-12-29",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Moderna/Recordati pivotal win in propionic acidemia validates chronic systemic intracellular mRNA",
+      "layers": [
+        "5"
+      ],
+      "primaryLayer": "5",
+      "verdict": "watch",
+      "bullets": [
+        "Moderna and Recordati reported positive topline results on 24 Dec 2026 (primary GlobeNewswire release; Pharmaphorum 28 Dec) from the Paramount registrational trial (P101 Part 2, NCT04159103; 24 patients over 1 year old, IV infusion every two weeks for up to 26 doses / ~12 months) of mRNA-3927 in propionic acidemia. [S]",
+        "mRNA-3927 achieved statistically significant reductions of 54% in centrally adjudicated annualized metabolic decompensation events and 52% in PA-related hospitalizations vs participants' own ~12-month pretreatment period, and was generally well tolerated with infrequent treatment-limiting side effects. [S]",
+        "Why underappreciated: released on Christmas Eve right after mRNA-4157 melanoma Priority Review (22 Dec), this is the first registrational success for an intracellular protein-replacement mRNA therapy — proving LNP-mRNA can support chronic repeat systemic dosing into liver mitochondria beyond vaccines and oncology.",
+        "Watch: full dataset (exact p-values, durability, liver and immunogenicity safety) at an upcoming medical conference and FDA/EMA filing feedback on the single-arm self-controlled design."
+      ],
+      "counterView": "Small single-arm self-controlled trial (24 patients measured against their own prior year, with no randomized placebo arm); propionic acidemia is ultra-rare and partnered with Recordati, limiting near-term commercial upside while regulators scrutinize chronic repeat-dose LNP safety.",
+      "sources": [
+        {
+          "name": "Moderna / Recordati (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html"
+        },
+        {
+          "name": "Pharmaphorum",
+          "url": "https://pharmaphorum.com/news/modernarecordati-mrna-drug-hits-mark-rare-disease-pa"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261229-03. Clock time was not recorded, so sentAt is null."
     }
   ]
 }
