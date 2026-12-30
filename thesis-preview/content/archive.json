@@ -3,23 +3,23 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-29T09:26:56+01:00",
+    "generatedAt": "2026-12-30T09:21:10+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-12-29",
-      "label": "17 Nov–29 Dec 2026, Europe/Paris",
+      "to": "2026-12-30",
+      "label": "17 Nov–30 Dec 2026, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 66,
+      "scout": 69,
       "brief": 25,
       "thesis-change": 3,
       "evening": 16,
       "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 118
+    "messageCount": 121
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -5253,6 +5253,102 @@
         }
       ],
       "provenance": "alpha-log.json A-20261229-03. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-30-broadcom-frore-3p5d-liquidjet",
+      "sourceId": "A-20261230-01",
+      "date": "2026-12-30",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Broadcom's >3,000 W 3.5D XDSiP XPUs push direct-to-chip cooling past skived 2D coldplates",
+      "layers": [
+        "1c",
+        "2a",
+        "2d"
+      ],
+      "primaryLayer": "1c",
+      "verdict": "watch",
+      "bullets": [
+        "Frore Systems and Broadcom announced on 29 Dec 2026 (PR Newswire, quoting Ken Kutzler, VP of AI Systems Development for Broadcom's ASIC Products Division) a collaboration on custom 3D ultra-short-loop, multi-stage LiquidJet coldplates for Broadcom's next-generation 3.5D XDSiP AI XPUs. [S]",
+        "The release discloses concrete next-gen custom-ASIC thermal specs: over 3,000 W per XPU package, hotspot heat flux above 400 W/cm2 on the compute die, and over 100 W/cm2 on the HBM stacks — cooled via semiconductor-style metal-wafer fabrication rather than skived 2D microchannels, with a claimed 0.0079 C/W coldplate thermal resistance and up to 25% higher AI Tokens/Watt. [S]",
+        "Why underappreciated: mainstream coverage treats data-center liquid cooling as a rack-level CDU and manifold story, whereas 3.5D stacked XPUs crossing 3 kW and 400 W/cm2 pull thermal value capture right onto the package and turn coldplate geometry into a quality-adjusted efficiency (Tokens/Watt) lever.",
+        "Watch: independent thermal benchmarks against two-phase and incumbent coldplates, hyperscaler qualification of >3 kW 3.5D XPUs in 2027, and whether wafer-fabbed 3D coldplates become a recurring 1c bottleneck or get absorbed by incumbent thermal vendors."
+      ],
+      "counterView": "Broadcom explicitly notes Frore is one vendor within a broad cooling ecosystem; no volume purchase order, hyperscaler ramp date, or independent verification of the 25% Tokens/Watt claim has been disclosed, and incumbent coldplate and two-phase vendors are advancing in parallel.",
+      "sources": [
+        {
+          "name": "Frore Systems / Broadcom (PR Newswire)",
+          "url": "https://www.prnewswire.com/news-releases/frore-systems-collaborates-with-broadcom-to-deliver-liquidjet-to-cool-next-generation-3-5d-ai-xpus-302975480.html"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261230-01. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-30-eaton-neocore-ul2877-sst",
+      "sourceId": "A-20261230-02",
+      "date": "2026-12-30",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Eaton's 15 kV NeoCore becomes the first UL 2877-certified medium-voltage solid-state transformer for 800 VDC AI data centers",
+      "layers": [
+        "1b",
+        "1c"
+      ],
+      "primaryLayer": "1b",
+      "verdict": "watch",
+      "bullets": [
+        "Eaton announced commercial availability on 16 Dec 2026 (primary press release, quoting UL Solutions EVP Alex Dadakis and DOE National Laboratory of the Rockies) of its NeoCore 15 kV medium-voltage solid-state transformer (MV SST), the first certified by UL Solutions to the 6th edition of UL 2877 — the U.S. code-authority safety standard for next-generation data-center power equipment. [S]",
+        "Built on Eaton's August 2025 Resilient Power Systems acquisition and manufactured at its expanded Youngsville, North Carolina facility, the 15 kV / 2-megawatt class platform enables direct medium-voltage-to-800 VDC conversion with fault ride-through and AI load-smoothing; a 35 kV variant and IEC certification for EMEA/APAC are in development. [S]",
+        "Why underappreciated: solid-state transformers for 800 VDC AI factories were largely dismissed as lab prototypes or early patents; clearing UL 2877 6th-edition certification removes the U.S. code-authority gate and signals that certified 1b incumbents are capturing the AC-to-DC transition rather than ceding it to startups.",
+        "Watch: conversion of current customer pilots into multi-hundred-megawatt hyperscaler orders, UL/IEC certification of the 35 kV platform, and whether 800 VDC architectures expand or compress total 1b electrical content per megawatt."
+      ],
+      "counterView": "Eaton's CEO cautioned in November 2026 that the timing of the AC-to-DC migration is not under Eaton's control; NeoCore is still in customer pilots with no disclosed gigawatt backlog or margin profile, and conventional medium-voltage transformers and UPS remain the vast majority of 2027 deliveries.",
+      "sources": [
+        {
+          "name": "Eaton Press Release (16 Dec 2026)",
+          "url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-ul-certified-solid-state-transformer-launch.html"
+        },
+        {
+          "name": "Utility Dive (5 Nov 2026)",
+          "url": "https://www.utilitydive.com/news/eaton-ceo-ac-to-dc-migration-is-real-because-of-large-power-savings/873887/"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261230-02. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "scout-2026-12-30-fadu-essd-controller-bargaining-split",
+      "sourceId": "A-20261230-03",
+      "date": "2026-12-30",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "FADU's 51%-of-sales eSSD controller order exposes asymmetric bargaining power down the AI storage chain",
+      "layers": [
+        "2b",
+        "2a"
+      ],
+      "primaryLayer": "2b",
+      "verdict": "watch",
+      "bullets": [
+        "Korea DART filing 20261224900125 (24 Dec 2026; Herald Business 24 Dec; DigiTimes 29–30 Dec): fabless Korean enterprise SSD controller designer FADU (KOSDAQ: 440110) signed a confirmed 47.24 billion won (35.32 million USD at 1,337.60 won/USD) supply contract with an unnamed overseas NAND flash manufacturer (3-year repeat customer; DigiTimes cites industry sources pointing to SanDisk), equal to 51.11% of FY2025 consolidated sales (92.42 billion won), delivering 23 Dec 2026 to 30 Sep 2027. [S][C]",
+        "Buried in the DART footnotes: zero contract or advance payment, net-30 settlement after delivery, outsourced fabless production funded upfront, and a buyer cancellation cap set at the lower of 0.5% or unavoidable direct costs. [S]",
+        "Why underappreciated: trade headlines focused on the 51%-of-revenue AI storage breakout, but comparing this filing against 28 Dec's 7-year deposit-backed DRAM/HBM LTAs shows how sharply value capture and financing resilience drop off once you move from physical fab oligopolies to replaceable fabless peripheral silicon.",
+        "Watch: whether 1H27 enterprise SSD contract pricing and controller gross margins tighten enough to bring prepayments down into NAND and storage silicon, or whether deposit-backed pricing power remains confined to HBM, leading-edge foundry, and lithography."
+      ],
+      "counterView": "A 3-year repeat order exceeding half of annual revenue still confirms genuine AI enterprise-SSD pull-through for inference storage tiers, and zero-deposit net-30 terms are standard for smaller fabless suppliers rebuilding credibility rather than proof of weak end-demand.",
+      "sources": [
+        {
+          "name": "K-AlphaDir / DART Filing 20261224900125 Analysis (26 Dec 2026)",
+          "url": "https://blog.kalphadir.com/2026/12/fadu.html"
+        },
+        {
+          "name": "DigiTimes (29–30 Dec 2026)",
+          "url": "https://www.digitimes.com/news/a20261229PD216/data-center-ic-design-data-revenue-sandisk.html"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261230-03. Clock time was not recorded, so sentAt is null."
     }
   ]
 }
