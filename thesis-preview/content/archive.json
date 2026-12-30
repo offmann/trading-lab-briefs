@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-30T09:21:10+01:00",
+    "generatedAt": "2026-12-30T10:57:08+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-12-30",
@@ -13,13 +13,13 @@
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
       "scout": 69,
-      "brief": 25,
+      "brief": 26,
       "thesis-change": 3,
       "evening": 16,
       "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 121
+    "messageCount": 122
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -5253,6 +5253,53 @@
         }
       ],
       "provenance": "alpha-log.json A-20261229-03. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "brief-2026-12-30",
+      "date": "2026-12-30",
+      "sentAt": "2026-12-30T11:05:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "brief",
+      "title": "Google TPUs reach Nvidia-scale volume in 2027 (reported): bargaining power shifts inside 2a, tolls stay in 2d/3a",
+      "layers": [
+        "2a",
+        "3a",
+        "2d",
+        "2b"
+      ],
+      "primaryLayer": "2a",
+      "verdict": "watch",
+      "bullets": [
+        "Reuters (29 Dec, unnamed sources): Google expects its 2027 foundry AI-chip volumes to roughly match Nvidia's; Meta agreed to lease most of Crux AI's 2027 TPU capacity. All firms declined comment. [S]",
+        "DIGITIMES (1 Dec) forecast 1.785 million TPU servers vs 1.743 million Nvidia servers in 2027; memory, not orders, is the binding constraint. [S]",
+        "Causal chain: buyers chasing lower cost per useful token rent TPU capacity, lifting TPU fleet utilization, Alphabet chip and cloud revenue and foundry wafers, and pressuring Nvidia pricing more than volume.",
+        "Morgan Stanley preview (29 Dec) sees TSMC 2027 capex at 80 to 85 billion dollars, about 30% above 2026, with EUV bookings possibly doubling; TSMC guides 14 Jan. [S][C]",
+        "DRAM spot keeps rolling over (DDR4 16Gb down about 18.6% in 30 days, TrendForce 30 Dec); export-control law takes effect 1 Jan; FOMC minutes tonight. [S]"
+      ],
+      "counterView": "Unit parity is not revenue parity: CUDA and rack-scale systems keep Nvidia's revenue per unit far higher, and Meta may be hedging GPU price and supply rather than migrating.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+        },
+        {
+          "name": "The Inference / DIGITIMES",
+          "url": "https://theinference.org/article/digitimes-google-tpu-servers-to-outsell-nvidia-s-1-785-million-to-1-743-million-in-2027"
+        },
+        {
+          "name": "TechFlow (Morgan Stanley TSMC preview)",
+          "url": "https://www.techflowpost.com/en-US/article/36484/morgan-stanley-tsmc-2027-capex-85-bill"
+        },
+        {
+          "name": "TrendForce DRAM spot",
+          "url": "https://www.trendforce.com/price/dram/dram_spot"
+        },
+        {
+          "name": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/business/202612300014"
+        }
+      ],
+      "provenance": "Advisor message as sent."
     },
     {
       "id": "scout-2026-12-30-broadcom-frore-3p5d-liquidjet",
