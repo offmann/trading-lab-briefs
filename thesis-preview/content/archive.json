@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-30T10:57:08+01:00",
+    "generatedAt": "2026-12-30T21:18:40+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-12-30",
@@ -15,11 +15,11 @@
       "scout": 69,
       "brief": 26,
       "thesis-change": 3,
-      "evening": 16,
+      "evening": 17,
       "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 122
+    "messageCount": 123
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -5396,6 +5396,43 @@
         }
       ],
       "provenance": "alpha-log.json A-20261230-03. Clock time was not recorded, so sentAt is null."
+    },
+    {
+      "id": "evening-2026-12-30-fomc-minutes",
+      "date": "2026-12-30",
+      "sentAt": "2026-12-30T21:35:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "evening",
+      "title": "Fed minutes lean hawkish, but the 2027 median path stays at 4.6%",
+      "layers": [
+        "1a",
+        "3a"
+      ],
+      "primaryLayer": "1a",
+      "verdict": "watch",
+      "bullets": [
+        "Dec 8–9 minutes: almost all participants see further hikes as likely; a couple saw merit in 50 bp. [S] Fed, 30 Dec",
+        "December SEP median for end-2027 is 4.6%, central tendency 4.6–4.9%; target range now 4–4.25%. [S] Fed SEP, 9 Dec",
+        "Desk noted market pricing of roughly three 25 bp hikes through late 2027. [S] minutes, 30 Dec",
+        "Officials cite demand for data-center build-out inputs and energy as inflation drivers: AI capex now shows up in the rate path.",
+        "So what: higher-for-longer pressures long-duration and debt-funded capex (1a power, neocloud credit); watch Dec CPI on 13 Jan."
+      ],
+      "counterView": "The minutes are three weeks stale and the median dot did not move; markets had already priced the path, and S&P drifted about 1% lower intraday rather than repricing sharply.",
+      "sources": [
+        {
+          "name": "Fed FOMC minutes Dec 8–9, 2026",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        },
+        {
+          "name": "Fed SEP Dec 2026",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+        },
+        {
+          "name": "CNBC 30 Dec",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+        }
+      ],
+      "provenance": "Advisor message as sent."
     }
   ]
 }
