@@ -3,23 +3,23 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-30T21:18:40+01:00",
+    "generatedAt": "2026-12-31T09:27:00+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-12-30",
-      "label": "17 Nov–30 Dec 2026, Europe/Paris",
+      "to": "2026-12-31",
+      "label": "17 Nov–31 Dec 2026, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 69,
+      "scout": 71,
       "brief": 26,
       "thesis-change": 3,
       "evening": 17,
       "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 123
+    "messageCount": 125
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -5433,6 +5433,78 @@
         }
       ],
       "provenance": "Advisor message as sent."
+    },
+    {
+      "id": "scout-2026-12-31-hbm-buyer-mix",
+      "sourceId": "A-20261231-01",
+      "date": "2026-12-31",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "HBM buyers are spreading out: Nvidia's share of HBM demand seen falling from 71% to 43% by 2027, which shifts bargaining power toward memory makers",
+      "layers": [
+        "2b",
+        "2a"
+      ],
+      "primaryLayer": "2b",
+      "verdict": "watch",
+      "bullets": [
+        "Fact: Omdia puts Nvidia at 71% of global HBM demand in 2025, 57% in 2026 and 43% in 2027, as AMD GPUs and custom ASICs take more. [S] (Omdia via ChosunBiz / IT Home, 27 Dec)",
+        "Fact: Omdia says 2026–2027 HBM supply is locked under long-term agreements with prepayments and penalty clauses, and 2027 HBM supply prices are set 50% to 90% above 2026. It flags possible price pressure from 2028. [S]",
+        "Why it's missed: the headlines read this as 'Nvidia losing share'. The bigger change is that HBM stops being a one-buyer market, so the buyer has less leverage over SK hynix, Samsung and Micron.",
+        "So what (inference): it supports 2b pricing through 2027 and the custom-silicon side of 2a. It also confirms the house view that the HBM gap has an end date, and 2028 is the first year it can break.",
+        "Watch: 2028 LTA talks (do floors and prepayments hold?), when Samsung qualifies HBM4E with non-Nvidia customers, and whether the custom-ASIC share keeps rising."
+      ],
+      "counterView": "A falling share is a mix effect, not lower volume: Nvidia's HBM bits can still grow strongly. Single-analyst forecasts at this range have moved a lot before.",
+      "sources": [
+        {
+          "name": "ChosunBiz (Omdia)",
+          "url": "https://biz.chosun.com/en/en-it/2026/12/27/IUDZ7E6W65BJZES75MNXSR6WFQ/"
+        },
+        {
+          "name": "IT Home (Omdia)",
+          "url": "https://www.ithome.com/1/048/124.htm"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261231-01; daily alpha scout 31 Dec 2026. Omdia report not seen first-hand; two syndications = one evidence family."
+    },
+    {
+      "id": "scout-2026-12-31-memory-policy-split",
+      "sourceId": "A-20261231-02",
+      "date": "2026-12-31",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "The commodity-memory rollover is coming from policy and consumer weakness, not from weaker AI demand. TrendForce sees NAND contract prices down 3–8% in 1Q27",
+      "layers": [
+        "2b",
+        "3c"
+      ],
+      "primaryLayer": "2b",
+      "verdict": "weakens",
+      "bullets": [
+        "Fact: TrendForce (29 Dec) sees conventional DRAM contract prices up 3–8% QoQ in 1Q27 and NAND down 3–8%, with enterprise SSD the only stable NAND category. [S] It had already cut its 2027 DRAM and NAND bit-demand forecasts on 21 Dec. [S]",
+        "Fact: the stated cause is new BIS limits on remote compute access and advanced-node wafer starts. These led Chinese CSPs and overseas neoclouds to cut server orders sharply. North American CSPs are taking the excess. PC and phone makers also lowered their 2027 build targets. [S]",
+        "Fact: TrendForce says LTA price caps limit server DRAM increases for some customers, the same 'caps below spot' issue Micron raised on 17 Dec. [S]",
+        "Why it matters (inference): this is the likeliest explanation for the spot DRAM drop. The demand loss is by region and policy, not a crack in AI demand. Even so, commodity DRAM and NAND have passed their peak pricing, while HBM and enterprise SSD hold up.",
+        "Thesis review: this weakens the commodity side of 2b and leaves the HBM side unchanged. It fits the house view that the memory gap is HBM-specific and time-limited, so no status change."
+      ],
+      "counterView": "If North American CSP orders keep growing and suppliers move more capacity into HBM, conventional DRAM could tighten again by late 2027.",
+      "sources": [
+        {
+          "name": "TrendForce 1Q27 price outlook (29 Dec)",
+          "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+        },
+        {
+          "name": "TrendForce 2027 Memory Outlook (21 Dec)",
+          "url": "https://www.trendforce.com/research/download/RP261218KL"
+        },
+        {
+          "name": "Chip Dispatch on Micron caps vs spot",
+          "url": "https://chipdispatch.com/articles/micron-s-largest-buyers-now-pay-below-spot-under-price-capped-contracts"
+        }
+      ],
+      "provenance": "alpha-log.json A-20261231-02; daily alpha scout 31 Dec 2026."
     }
   ]
 }
