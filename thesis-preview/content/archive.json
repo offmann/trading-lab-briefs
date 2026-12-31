@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-31T09:27:00+01:00",
+    "generatedAt": "2026-12-31T10:49:28+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2026-12-31",
@@ -13,13 +13,13 @@
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
       "scout": 71,
-      "brief": 26,
+      "brief": 27,
       "thesis-change": 3,
       "evening": 17,
       "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 125
+    "messageCount": 126
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -5433,6 +5433,52 @@
         }
       ],
       "provenance": "Advisor message as sent."
+    },
+    {
+      "id": "brief-2026-12-31-copper-tariff",
+      "date": "2026-12-31",
+      "sentAt": "2026-12-31T10:55:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "brief",
+      "title": "US sets 15% refined copper tariff for 1 Jan (30% in 2028), adding cost pressure to grid and data-center build-outs",
+      "layers": [
+        "1b",
+        "1c",
+        "1a"
+      ],
+      "primaryLayer": "1b",
+      "verdict": "watch",
+      "bullets": [
+        "Fact: On 30 Dec 2026, the White House signed a Section 232 Proclamation imposing a 15% ad valorem tariff on imports of refined copper and copper alloys from 1 Jan 2027, rising to 30% on 1 Jan 2028, with Commerce to propose added copper-derivative inclusions in the coming weeks. [S] White House Fact Sheet, 30 Dec 2026",
+        "Market reaction: London copper jumped as much as 9.02% and Shanghai copper hit its 9% daily upper limit on 31 Dec as the 2028 step-up reinforced tight ex-US supply expectations. [S] Reuters, 31 Dec 2026",
+        "Causal chain (1b/1c): higher landed US refined-copper costs → higher bill-of-materials for transformers, switchgear, busbars and data-center cabling → tests pricing pass-through at electrical OEMs (such as Eaton and GE Vernova) and raises hyperscaler build-out capex per megawatt.",
+        "Macro link: reinforces the 30 Dec Fed minutes warning that demand for data-center build-out inputs is feeding inflation — keeping rate sensitivity elevated for capital-intensive Layer 1 power and debt-funded neocloud projects.",
+        "Off-day check: S.6088 / MATCH Act remains Presented to President on Congress.gov (auto-enacts 1 Jan 2027); TrendForce commodity DRAM spot remains in rollover (DDR5 16Gb down 20.45% and DDR4 16Gb down 20.36% over 30 days as of 31 Dec). [S][C] Congress.gov / TrendForce"
+      ],
+      "counterView": "US traders front-loaded refined copper imports past the prior annual record in the first 10 months of 2026, creating a domestic buffer; large grid OEMs typically use commodity-indexation clauses in multi-year contracts, so the squeeze may land more on hyperscaler capex inflation than on OEM margins.",
+      "sources": [
+        {
+          "name": "White House Fact Sheet (30 Dec 2026)",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+        },
+        {
+          "name": "White House Proclamation (30 Dec 2026)",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+        },
+        {
+          "name": "Reuters (31 Dec 2026)",
+          "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/"
+        },
+        {
+          "name": "Congress.gov S.6088",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions"
+        },
+        {
+          "name": "TrendForce DRAM Spot",
+          "url": "https://www.trendforce.com/price/dram/dram_spot"
+        }
+      ],
+      "provenance": "Off-day portfolio brief check, 31 Dec 2026 (site-only)."
     },
     {
       "id": "scout-2026-12-31-hbm-buyer-mix",
