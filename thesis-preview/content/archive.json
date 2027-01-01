@@ -3,23 +3,23 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2026-12-31T10:49:28+01:00",
+    "generatedAt": "2027-01-01T09:18:52+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2026-12-31",
-      "label": "17 Nov–31 Dec 2026, Europe/Paris",
+      "to": "2027-01-01",
+      "label": "17 Nov 2026–1 Jan 2027, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 71,
+      "scout": 72,
       "brief": 27,
       "thesis-change": 3,
       "evening": 17,
       "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 126
+    "messageCount": 127
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -5551,6 +5551,45 @@
         }
       ],
       "provenance": "alpha-log.json A-20261231-02; daily alpha scout 31 Dec 2026."
+    },
+    {
+      "id": "scout-2027-01-01-power-delivery-chokepoints",
+      "sourceId": "A-20270101-01",
+      "date": "2027-01-01",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Power conversion next to the AI chip is getting fewer suppliers and a patent toll: a hyperscaler's Vicor licence starts today, and Samsung is reported to be leaving GaN foundry",
+      "layers": [
+        "1c",
+        "2a"
+      ],
+      "primaryLayer": "1c",
+      "verdict": "watch",
+      "bullets": [
+        "Fact: Vicor says a major hyperscaler took a non-exclusive licence to its vertical power delivery (VPD) patents, effective 1 Jan 2027. The licence does not release supplier Delta from past infringement. [S] (Vicor, 30 Nov)",
+        "Fact: the US ITC case 337-TA-1526 names Delta, Infineon, Monolithic Power, Flex, Celestica, Quanta, Foxconn and Luxshare. Vicor wants import exclusion orders. The target date is 15 May 2028. [S] (USITC notice, 15 Dec)",
+        "Fact (single trade-press report, unconfirmed): Samsung is leaving GaN power foundry before mass production, stopping epi process gas from Feb 2027, and may sell the tools to DB HiTek. This comes after TSMC's GaN foundry exit announced in 2025. [S] (TheElec via 半导纵横, 30 Dec)",
+        "Why it's missed: the power story gets told through turbines and utilities. The board-level step (GaN power supplies for 800V racks, power modules right next to the GPU) is where supply is thinning out.",
+        "So what (inference): there are fewer second sources and licensing costs are showing up, which shifts pricing power toward patent holders and the GaN fabs that remain. For the book this is a 1c note: the box is empty and VRT is the watch name. It doesn't change 2a.",
+        "Watch: more hyperscaler or OEM licences before the 2028 ITC date; who picks up Samsung's GaN customers (DB HiTek, PSMC, Innoscience); any 800V rack delays blamed on power parts."
+      ],
+      "counterView": "Samsung's exit may just be its own reliability failure plus its planned 8-inch shutdown. ITC cases often end in narrow orders or settlements.",
+      "sources": [
+        {
+          "name": "Vicor press release (30 Nov)",
+          "url": "https://vicorcorporation.gcs-web.com/news-releases/news-release-details/vicor-announces-new-vpd-license"
+        },
+        {
+          "name": "USITC 337-TA-1526 notice (15 Dec)",
+          "url": "https://www.usitc.gov/sites/default/files/secretary/fed_reg_notices/337/337_1526_notice12152026sgl.pdf"
+        },
+        {
+          "name": "半导纵横 / TheElec (30 Dec)",
+          "url": "https://www.icviews.cn/news/39488/7"
+        }
+      ],
+      "provenance": "alpha-log.json A-20270101-01; daily alpha scout 1 Jan 2027. Samsung GaN report = one Korean trade-press family, unconfirmed."
     }
   ]
 }
