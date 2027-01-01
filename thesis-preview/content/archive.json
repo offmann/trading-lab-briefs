@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2027-01-01T09:18:52+01:00",
+    "generatedAt": "2027-01-01T10:57:04+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2027-01-01",
@@ -13,13 +13,13 @@
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
       "scout": 72,
-      "brief": 27,
+      "brief": 28,
       "thesis-change": 3,
       "evening": 17,
       "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 127
+    "messageCount": 128
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -5551,6 +5551,65 @@
         }
       ],
       "provenance": "alpha-log.json A-20261231-02; daily alpha scout 31 Dec 2026."
+    },
+    {
+      "id": "brief-2027-01-01",
+      "date": "2027-01-01",
+      "sentAt": "2027-01-01T11:00:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "brief",
+      "title": "January's chip gate is 10 Jan, not 1 Jan: China's rare-earth pause expires as utilities lock 20-year AI power deals and the 10-year ends 2026 at 5.2%",
+      "layers": [
+        "2d",
+        "1a",
+        "2b",
+        "3a"
+      ],
+      "primaryLayer": "2d",
+      "verdict": "watch",
+      "bullets": [
+        "The US export-controls law (S.6088) took effect 1 Jan without a signature. ASML says the vote brings no immediate operational change. China's suspension of its October 2025 rare-earth package ends 10 Jan unless a new notice extends it, and Reuters (23 Dec) reported Beijing weighing curbs on foreign chip tools that contain Chinese rare earths. [S]",
+        "Xcel's 8-K (31 Dec) discloses a 20-year service agreement with an unnamed hyperscaler, backed by about 4.4 gigawatts of new generation and about 8 billion dollars of capex. NRG (30 Dec) plans a roughly 1.2 gigawatt Texas gas plant on a ~15-year deal. Demand is confirmed, and so is a new-build supply response that should cap scarcity rents over time. [S]",
+        "Commodity memory keeps rolling over: DDR5 16Gb spot fell 20.45% over 30 days (TrendForce, 31 Dec), and December DDR5 contract prices were reportedly down 9.8% month on month (single source). HBM pricing is still rising. [S][C]",
+        "The 10-year Treasury ended 2026 at 5.197%, up 1.04 points on the year (Dow Jones). BofA sees semiconductors falling another 10–15% into a Q1 2027 trough; its recovery checklist is Nvidia clarity, 2028 estimate cuts and an end to rate hikes. [S]",
+        "Next: US jobs report 8 Jan, rare-earth notice 10 Jan, CPI 13 Jan, TSMC Q4 call 14 Jan (options imply about a 7.5% move vs a 2.9% average). First monthly report card: entries on pre-written price levels beat entries at earnings prints, and 'wait' calls need an upside re-score line too. [S][C]"
+      ],
+      "counterView": "The US–China truce runs to July 2027 and a quiet rare-earth renewal is plausible. BofA still sees 2027 cloud capex up more than 60%, so this is a deceleration, not a demand collapse.",
+      "sources": [
+        {
+          "name": "RareEarthDirectory (MOFCOM timeline)",
+          "url": "https://rareearthdirectory.com/policy/china-export-controls-timeline/"
+        },
+        {
+          "name": "Reuters (China weighs rare-earth curbs)",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+        },
+        {
+          "name": "Xcel 8-K (StockTitan)",
+          "url": "https://www.stocktitan.net/sec-filings/XEL/8-k-xcel-energy-inc-reports-material-event-ba942cf939af.html"
+        },
+        {
+          "name": "The Next Web (Xcel / NRG)",
+          "url": "https://thenextweb.com/news/data-centre-power-deals-xcel-nrg-unnamed-hyperscaler"
+        },
+        {
+          "name": "TrendForce DRAM spot",
+          "url": "https://www.trendforce.com/price/dram/dram_spot"
+        },
+        {
+          "name": "Dow Jones via Morningstar (10-year)",
+          "url": "https://www.morningstar.com/news/dow-jones/202612313477/10-year-treasury-yield-rises-to-5197-this-year-data-talk"
+        },
+        {
+          "name": "Proactive (BofA semis)",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104149"
+        },
+        {
+          "name": "TSMC financial calendar",
+          "url": "https://investor.tsmc.com/english/financial-calendar"
+        }
+      ],
+      "provenance": "Advisor message as sent."
     },
     {
       "id": "scout-2027-01-01-power-delivery-chokepoints",
