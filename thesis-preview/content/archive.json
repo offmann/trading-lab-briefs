@@ -3,23 +3,23 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2027-01-01T10:57:04+01:00",
+    "generatedAt": "2027-01-02T09:22:55+01:00",
     "coverage": {
       "from": "2026-11-17",
-      "to": "2027-01-01",
-      "label": "17 Nov 2026–1 Jan 2027, Europe/Paris",
+      "to": "2027-01-02",
+      "label": "17 Nov 2026–2 Jan 2027, Europe/Paris",
       "note": "Sanitized public copy of messages that were actually sent in this window. It is not the complete historical archive. Silent off-day briefs and silent evening checks are omitted. Scout items have a date but no recorded clock time, so sentAt is null and is not invented."
     },
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
-      "scout": 72,
+      "scout": 73,
       "brief": 28,
       "thesis-change": 3,
       "evening": 17,
       "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 128
+    "messageCount": 129
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -5649,6 +5649,41 @@
         }
       ],
       "provenance": "alpha-log.json A-20270101-01; daily alpha scout 1 Jan 2027. Samsung GaN report = one Korean trade-press family, unconfirmed."
+    },
+    {
+      "id": "scout-2027-01-02-avgo-vendor-financing",
+      "sourceId": "A-20270102-01",
+      "date": "2027-01-02",
+      "sentAt": null,
+      "timezone": "Europe/Paris",
+      "type": "scout",
+      "title": "Custom AI chips now come with vendor credit: Broadcom's 10-K shows ~137 billion dollars of maximum lease guarantees, loans and note commitments to rack buyers",
+      "layers": [
+        "2a",
+        "3b"
+      ],
+      "primaryLayer": "2a",
+      "verdict": "watch",
+      "bullets": [
+        "Fact: Broadcom's FY26 10-K (Note 14, as of 1 Nov 2026) lists residual value guarantees on leased AI racks capped at 43 billion dollars (SPE, Oct 2026) and 29 billion dollars (existing lessor, Jun 2026), a 15.7 billion dollars secured loan to a customer for AI racks, a 1.5 billion dollars SPE loan facility and 5.5 billion dollars of SPE swap guarantees. [S]",
+        "Fact: the lessee may issue Broadcom up to 42 billion dollars of convertible notes 'solely to fund its lease payments'. Maximums sum to ~136.7 billion dollars [C]. Nothing drawn or triggered yet; 1.5 billion dollars of RVGs live. [S]",
+        "Fact: one distributor was 49% of FY26 revenue (32% in FY25); one customer was 68% of net receivables (44%); trade receivables 19.91 billion dollars vs 7.15 billion dollars a year earlier. [S]",
+        "Why it's missed: coverage fixed on RPO and the 130 billion dollars purchase commitments; the credit note sits deep in the filing.",
+        "So what (inference): part of custom silicon's share gain is financed with the chip designer's balance sheet, the same pattern as Nvidia's guarantees. The 2a toll looks lower-quality than headline backlog; the buyer side (capital-constrained labs) is the weak link.",
+        "Watch: Q1 FY27 10-Q (~March 2027): RVGs committed, loan drawn, notes issued, receivable concentration."
+      ],
+      "counterView": "These are contingent, rack-secured (72.5%/85% of lease owed less rack value) and nothing has paid out; structured financing can simply widen the customer base.",
+      "sources": [
+        {
+          "name": "Broadcom FY26 10-K (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+        },
+        {
+          "name": "24/7 Wall St (31 Dec)",
+          "url": "https://247wallst.com/investing/2026/12/31/one-mystery-customer-accounts-for-68-of-what-broadcom-is-owed/"
+        }
+      ],
+      "provenance": "alpha-log.json A-20270102-01. Clock time was not recorded, so sentAt is null."
     }
   ]
 }
