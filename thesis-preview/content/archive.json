@@ -3,7 +3,7 @@
   "meta": {
     "title": "House view",
     "timezone": "Europe/Paris",
-    "generatedAt": "2027-01-02T09:22:55+01:00",
+    "generatedAt": "2027-01-02T10:52:25+01:00",
     "coverage": {
       "from": "2026-11-17",
       "to": "2027-01-02",
@@ -13,13 +13,13 @@
     "privacy": "Public copy only. No allocations, amounts, fills, or personal trigger prices. Tickers are macro examples of a mechanism. They are not holdings, allocations, or recommendations. Watch lines are qualitative. Market figures are written without a dollar sign or a GW/MW abbreviation so they stay inside the public-site privacy tests.",
     "counts": {
       "scout": 73,
-      "brief": 28,
+      "brief": 29,
       "thesis-change": 3,
       "evening": 17,
       "thinkers": 6,
       "alert": 2
     },
-    "messageCount": 129
+    "messageCount": 130
   },
   "houseThesis": {
     "id": "overview.thesis",
@@ -5649,6 +5649,56 @@
         }
       ],
       "provenance": "alpha-log.json A-20270101-01; daily alpha scout 1 Jan 2027. Samsung GaN report = one Korean trade-press family, unconfirmed."
+    },
+    {
+      "id": "brief-2027-01-02-iran-strikes",
+      "date": "2027-01-02",
+      "sentAt": "2027-01-02T11:00:00+01:00",
+      "timezone": "Europe/Paris",
+      "type": "brief",
+      "title": "US-Israel strikes on Iran reopen oil-inflation and real-rate risk ahead of Monday's open; BTC breaks to 47 thousand dollars (F&G 12)",
+      "layers": [
+        "1a",
+        "3a",
+        "2a"
+      ],
+      "primaryLayer": "1a",
+      "verdict": "watch",
+      "bullets": [
+        "Fact: Overnight 1–2 Jan 2027, the US and Israel resumed major joint strikes on Iran (explosions from ~22:15 GMT Friday; CENTCOM confirmed major combat operations at 00:46 GMT Saturday, including a GBU-43 MOAB on Farsi Island; >200 IDF aircraft). Iran retaliated Saturday with missiles and drones against Israel and US bases across Qatar, the UAE (debris killed one in Dubai), Kuwait, and Saudi Arabia. [S] BBC / Reuters, 2 Jan 2027",
+        "Energy and macro causal chain: Brent crude already settled at 90.33 dollars/bbl on 31 Dec (+7.1% on the day, +48% in 2026), with Hormuz clearance running ~10.9M bbl/d vs 17.1M pre-war and IRGC warnings to oil terminals. A Monday gap toward 95 dollars–100 dollars+ oil lands on top of a 5.20% 10-year Treasury yield and the 15% US refined-copper tariff (effective 1 Jan) → higher headline inflation risk → higher real-rate / Fed-hike tail risk → tighter financing gate for capital-intensive AI infrastructure. [S] Reuters / The National, 2 Jan 2027",
+        "Live 24/7 risk-off gauge (BTC): Bitcoin dropped ~5.2% over 24h on OKX to 47 dollars,019.9 (low 46 dollars,397.8 vs 49 dollars,580 open), taking drawdown from its 365-day high (96 dollars,945.9) to −51.5%, Mayer multiple to 0.691 (vs 68 dollars,074.7 200-DMA), and Fear & Greed down from 19 to 12 (Extreme Fear). Post-strike ETF flows will not print until Monday's US session. [S][C] OKX / alternative.me, 2 Jan 2027",
+        "Layer read-across (1a / 3a): US domestic baseload power (nuclear and domestic gas) carries no Strait of Hormuz fuel dependency, whereas Iranian missile threats across the UAE, Qatar, and Saudi Arabia underscore kinetic and insurance risk on Gulf sovereign AI data-center plans relative to US domestic capacity.",
+        "Off-day watch: Trump's 15:00 Paris (09:00 EST) briefing today; Monday's open on Brent, 10-year yields above 5.20%, and BTC ETF flows; whether Gulf oil/LNG export terminals or Hormuz transit are disrupted. China's rare-earth pause still runs to 10 Jan with no new MOFCOM extension yet; morning alpha scout already covered Broadcom's FY26 10-K vendor-financing note."
+      ],
+      "counterView": "Crude partially priced strike risk on 31 Dec (+7.1%), Saudi and UAE pipeline bypasses (Yanbu, Fujairah) cushion Hormuz disruption, and if Iranian retaliation stays confined to military bases without hitting Gulf oil or LNG export terminals, geopolitical oil spikes often fade after the initial Monday gap.",
+      "sources": [
+        {
+          "name": "BBC News (2 Jan 2027)",
+          "url": "https://www.bbc.com/news/articles/ck9ddqxx042do"
+        },
+        {
+          "name": "Reuters — US, Israel strike Iran (2 Jan 2027)",
+          "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+        },
+        {
+          "name": "Reuters — Oil prices upward pressure (2 Jan 2027)",
+          "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"
+        },
+        {
+          "name": "The National — Oil & Hormuz (2 Jan 2027)",
+          "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+        },
+        {
+          "name": "OKX BTC-USDT",
+          "url": "https://www.okx.com/trade-spot/btc-usdt"
+        },
+        {
+          "name": "Alternative.me Fear & Greed",
+          "url": "https://alternative.me/crypto/fear-and-greed-index/"
+        }
+      ],
+      "provenance": "Off-day portfolio brief check, 2 Jan 2027 (site-only)."
     },
     {
       "id": "scout-2027-01-02-avgo-vendor-financing",
